@@ -1,0 +1,6851 @@
+[
+{
+"q": "Which of the following is an expectation of people living in the UK?",
+"o": [
+"Treat others with fairness",
+"Join the armed forces",
+"Vote for the governing party",
+"Attend a place of worship"
+],
+"a": [
+0
+],
+"e": "Tratar os outros com justiça está na lista do que se espera de quem mora no Reino Unido.",
+"c": 2,
+"id": 0
+},
+{
+"q": "Is the following statement TRUE or FALSE? 'The values and expectations in the handbook apply only to people with settled status.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "Valem para todos que vivem no Reino Unido, não só para quem tem status permanente.",
+"c": 2,
+"id": 1
+},
+{
+"q": "In the oath of allegiance, to whom does a new citizen promise to be faithful?",
+"o": [
+"The Prime Minister",
+"The reigning monarch",
+"The Archbishop of Canterbury",
+"The Speaker of the House of Commons"
+],
+"a": [
+1
+],
+"e": "Oath e affirmation são lealdade ao monarca. O pledge é lealdade ao Reino Unido.",
+"c": 2,
+"id": 2
+},
+{
+"q": "The citizenship pledge is a promise of loyalty to:",
+"o": [
+"The monarch only",
+"The Church of England",
+"The United Kingdom",
+"The local council"
+],
+"a": [
+2
+],
+"e": "Macete: Pledge é pro País.",
+"c": 2,
+"id": 3
+},
+{
+"q": "Which TWO of the following are responsibilities that come with citizenship?",
+"o": [
+"Serving on a jury when called",
+"Helping others in the community",
+"Voting for the party in government",
+"Joining a trade union"
+],
+"a": [
+0,
+1
+],
+"e": "Tia Joana Vende Empada: Tax, Jury, Volunteering, Environment.",
+"c": 2,
+"id": 4
+},
+{
+"q": "What does the 'rule of law' mean?",
+"o": [
+"The police make the laws",
+"Everyone, including the government, is subject to the law",
+"Only citizens must obey the law",
+"Judges are chosen by the people"
+],
+"a": [
+1
+],
+"e": "Ninguém está acima da lei, nem o governo.",
+"c": 2,
+"id": 5
+},
+{
+"q": "What does 'individual liberty' mean?",
+"o": [
+"Freedom to live without unjustified interference by the state or others",
+"Freedom to ignore the law",
+"The right to free healthcare abroad",
+"Freedom from paying tax"
+],
+"a": [
+0
+],
+"e": "É o 'I' de Deu RUim ToPar: liberdade pessoal sem interferência injusta.",
+"c": 2,
+"id": 6
+},
+{
+"q": "Is the following statement TRUE or FALSE? 'The oath, the affirmation and the pledge all have the same legal force.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Os três têm o mesmo valor legal. Muda só a forma (com Deus, sem Deus, ao país).",
+"c": 2,
+"id": 7
+},
+{
+"q": "Which of these is a right given to permanent residents and citizens?",
+"o": [
+"A right to join in the election of a government",
+"A right to a free car",
+"A right to avoid paying council tax",
+"A right to a government job"
+],
+"a": [
+0
+],
+"e": "Reza, Fala, Iguala, Julga e Vota. Este é o 'Vota'.",
+"c": 2,
+"id": 8
+},
+{
+"q": "Which principle means accepting that people of different religions, and of none, can live together in peace?",
+"o": [
+"Democracy",
+"Tolerance of those with different faiths and beliefs",
+"The rule of law",
+"Participation in community life"
+],
+"a": [
+1
+],
+"e": "É o 'To' de Deu RUim ToPar.",
+"c": 2,
+"id": 9
+},
+{
+"q": "What is the capital city of Scotland?",
+"o": [
+"Glasgow",
+"Aberdeen",
+"Edinburgh",
+"Dundee"
+],
+"a": [
+2
+],
+"e": "Edimburgo, onde fica o Parlamento escocês (Holyrood). Glasgow é a maior cidade, mas não a capital.",
+"c": 3,
+"id": 10
+},
+{
+"q": "The Union Jack combines the crosses of which patron saints?",
+"o": [
+"St George, St Andrew and St Patrick",
+"St George, St David and St Andrew",
+"St David, St Patrick and St Andrew",
+"St George, St David and St Patrick"
+],
+"a": [
+0
+],
+"e": "Gales (St David) fica de fora: o dragão não cabe na Union Jack.",
+"c": 3,
+"id": 11
+},
+{
+"q": "What does the flag of Scotland look like?",
+"o": [
+"A red cross on a white background",
+"A white diagonal cross on a blue background",
+"A red dragon on green and white",
+"A red diagonal cross on white"
+],
+"a": [
+1
+],
+"e": "É o Saltire, a cruz de St Andrew. A cruz vermelha diagonal é a de St Patrick.",
+"c": 3,
+"id": 12
+},
+{
+"q": "When is St Patrick's Day?",
+"o": [
+"1 March",
+"17 March",
+"23 April",
+"30 November"
+],
+"a": [
+1
+],
+"e": "Davi Pegou o Gato do André: 1/3, 17/3, 23/4, 30/11.",
+"c": 3,
+"id": 13
+},
+{
+"q": "When is St Andrew's Day?",
+"o": [
+"30 November",
+"1 March",
+"23 April",
+"17 March"
+],
+"a": [
+0
+],
+"e": "30 de novembro, feriado opcional na Escócia. É o último do ano.",
+"c": 3,
+"id": 14
+},
+{
+"q": "Which part of the United Kingdom is NOT part of Great Britain?",
+"o": [
+"Wales",
+"Scotland",
+"Northern Ireland",
+"England"
+],
+"a": [
+2
+],
+"e": "Great Britain tem 3 nações. O UK soma a Irlanda do Norte.",
+"c": 3,
+"id": 15
+},
+{
+"q": "Which TWO of the following are Crown Dependencies?",
+"o": [
+"Guernsey",
+"The Isle of Man",
+"The Shetland Islands",
+"The Isle of Wight"
+],
+"a": [
+0,
+1
+],
+"e": "Jersey, Guernsey e Isle of Man. As Shetland fazem parte da Escócia, e a Isle of Wight, da Inglaterra.",
+"c": 3,
+"id": 16
+},
+{
+"q": "Is the following statement TRUE or FALSE? 'The Crown Dependencies have their own parliaments and their own laws.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Elas têm parlamento, leis e impostos próprios. O Reino Unido cuida da defesa e da representação internacional.",
+"c": 3,
+"id": 17
+},
+{
+"q": "In which city does the National Assembly for Wales sit?",
+"o": [
+"Swansea",
+"Cardiff",
+"Newport",
+"Bangor"
+],
+"a": [
+1
+],
+"e": "Cardiff, a capital galesa. Gales tem Assembly, não Parliament.",
+"c": 3,
+"id": 18
+},
+{
+"q": "What is the name of the building where the Northern Ireland Assembly meets?",
+"o": [
+"Holyrood",
+"Stormont",
+"Westminster",
+"Cardiff Bay"
+],
+"a": [
+1
+],
+"e": "Stormont, em Belfast. Holyrood é a Escócia; a Assembleia galesa fica em Cardiff.",
+"c": 3,
+"id": 19
+},
+{
+"q": "What is the highest mountain in Wales?",
+"o": [
+"Ben Nevis",
+"Scafell Pike",
+"Snowdon (Yr Wyddfa)",
+"Slieve Donard"
+],
+"a": [
+2
+],
+"e": "Snow-don: neve no País de Gales. Ben Nevis é o mais alto do Reino Unido inteiro.",
+"c": 3,
+"id": 20
+},
+{
+"q": "What is the longest river in England?",
+"o": [
+"The Thames",
+"The Severn",
+"The Tyne",
+"The Trent"
+],
+"a": [
+0
+],
+"e": "O Thames é o mais longo da Inglaterra. O Severn é o mais longo do Reino Unido.",
+"c": 3,
+"id": 21
+},
+{
+"q": "Which TWO of the following countries are Commonwealth realms with King Charles III as head of state?",
+"o": [
+"Canada",
+"Australia",
+"India",
+"The United States"
+],
+"a": [
+0,
+1
+],
+"e": "Canadá, Austrália e Nova Zelândia são exemplos de realms. A Índia é membro, mas é república. Os EUA não são membros.",
+"c": 3,
+"id": 22
+},
+{
+"q": "Which of the four nations has by far the largest population?",
+"o": [
+"Scotland",
+"Wales",
+"England",
+"Northern Ireland"
+],
+"a": [
+2
+],
+"e": "Pelo livro oficial: Inglaterra ≈ 84% da população, Escócia ≈ 8%, Gales ≈ 5%, Irlanda do Norte menos de 3%.",
+"c": 3,
+"id": 23
+},
+{
+"q": "The term 'Westminster' is often used as shorthand for:",
+"o": [
+"The Scottish Parliament",
+"The UK Parliament",
+"The Royal Family",
+"The Supreme Court"
+],
+"a": [
+1
+],
+"e": "Westminster é a área de Londres onde fica o Parlamento do Reino Unido.",
+"c": 3,
+"id": 24
+},
+{
+"q": "Which country is part of the British Isles but is an independent state?",
+"o": [
+"Scotland",
+"Northern Ireland",
+"The Republic of Ireland",
+"Wales"
+],
+"a": [
+2
+],
+"e": "British Isles é o mapa. A República da Irlanda está nele, mas não no Reino Unido.",
+"c": 3,
+"id": 25
+},
+{
+"c": 2,
+"q": "Which of the following is a responsibility of people living in the UK?",
+"o": [
+"Look after yourself and your family",
+"Vote in every local election",
+"Join a political party",
+"Attend a religious service"
+],
+"a": [
+0
+],
+"e": "Cuidar de si e da família está na lista de responsabilidades. Votar é direito, não obrigação.",
+"id": 26
+},
+{
+"c": 2,
+"q": "Which TWO things must people who want to become permanent residents or citizens be able to do?",
+"o": [
+"Speak and read English",
+"Have a good understanding of life in the UK",
+"Drive a car",
+"Own a property"
+],
+"a": [
+0,
+1
+],
+"e": "Falar e ler inglês e conhecer a vida no Reino Unido. Por isso existem o SELT e o Life in the UK Test.",
+"id": 27
+},
+{
+"c": 2,
+"q": "Which TWO are fundamental principles of British life?",
+"o": [
+"Democracy",
+"Participation in community life",
+"Loyalty to a political party",
+"Membership of a trade union"
+],
+"a": [
+0,
+1
+],
+"e": "Deu RUim ToPar: Democracy, Rule of law, Individual liberty, Tolerance, Participation.",
+"id": 28
+},
+{
+"c": 2,
+"q": "Between which ages can you be asked to serve on a jury?",
+"o": [
+"16 and 65",
+"18 and 70",
+"21 and 80",
+"18 and 65"
+],
+"a": [
+1
+],
+"e": "No livro oficial, de 18 a 70 anos.",
+"id": 29
+},
+{
+"c": 2,
+"q": "Is the following statement TRUE or FALSE? 'Only British citizens have to pay income tax.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "Quem trabalha no Reino Unido paga imposto, seja cidadão ou não. Pagar impostos é o 'Tia' de Tia Joana Vende Empada.",
+"id": 30
+},
+{
+"c": 2,
+"q": "What is the affirmation at a citizenship ceremony?",
+"o": [
+"A promise of loyalty to the monarch without mentioning God",
+"A promise to join the armed forces",
+"A promise to vote in elections",
+"A promise made only by children"
+],
+"a": [
+0
+],
+"e": "Oath: Olha pro céu (menciona Deus). Affirmation: Afasta Deus. Os dois são lealdade ao rei.",
+"id": 31
+},
+{
+"c": 2,
+"q": "Which of these is a right that people in the UK have?",
+"o": [
+"Freedom of belief and religion",
+"Free housing for everyone",
+"Exemption from the law",
+"A guaranteed government job"
+],
+"a": [
+0
+],
+"e": "Reza, Fala, Iguala, Julga e Vota: este é o 'Reza'.",
+"id": 32
+},
+{
+"c": 2,
+"q": "Is the following statement TRUE or FALSE? 'In the UK, people can express their opinions freely, within the law.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Liberdade de expressão é um direito, mas dentro da lei: incitar ódio ou violência não é permitido.",
+"id": 33
+},
+{
+"c": 3,
+"q": "What is the capital city of Northern Ireland?",
+"o": [
+"Derry",
+"Belfast",
+"Armagh",
+"Dublin"
+],
+"a": [
+1
+],
+"e": "Belfast. Dublin é a capital da República da Irlanda, outro país.",
+"id": 34
+},
+{
+"c": 3,
+"q": "When is St David's Day?",
+"o": [
+"1 March",
+"17 March",
+"23 April",
+"30 November"
+],
+"a": [
+0
+],
+"e": "Davi Pegou o Gato do André: David é o primeiro do ano, 1º de março.",
+"id": 35
+},
+{
+"c": 3,
+"q": "Which nation's flag shows a red dragon?",
+"o": [
+"Scotland",
+"Wales",
+"Northern Ireland",
+"England"
+],
+"a": [
+1
+],
+"e": "O dragão vermelho é de Gales, que não aparece na Union Jack.",
+"id": 36
+},
+{
+"c": 3,
+"q": "What is the highest mountain in England?",
+"o": [
+"Ben Nevis",
+"Snowdon",
+"Scafell Pike",
+"Slieve Donard"
+],
+"a": [
+2
+],
+"e": "Scafell Pike: sobe o andaime (scaffold) até a ponta (pike). Ben Nevis é o mais alto do Reino Unido.",
+"id": 37
+},
+{
+"c": 3,
+"q": "What is the Scottish Parliament building usually called?",
+"o": [
+"Holyrood",
+"Stormont",
+"Westminster",
+"Cardiff Bay"
+],
+"a": [
+0
+],
+"e": "Holyrood, em Edimburgo. Stormont é a Irlanda do Norte.",
+"id": 38
+},
+{
+"c": 3,
+"q": "Is the following statement TRUE or FALSE? 'The Isle of Wight is a Crown Dependency.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "A Isle of Wight faz parte da Inglaterra. As Crown Dependencies são Jersey, Guernsey e Isle of Man.",
+"id": 39
+},
+{
+"c": 3,
+"q": "Which TWO matters are decided by the UK Parliament at Westminster, not by the devolved parliaments?",
+"o": [
+"Defence",
+"Foreign affairs",
+"Health",
+"Education"
+],
+"a": [
+0,
+1
+],
+"e": "Defesa e relações exteriores ficam com Westminster. Saúde e educação são devolvidas.",
+"id": 40
+},
+{
+"c": 3,
+"q": "Is the following statement TRUE or FALSE? 'Membership of the Commonwealth is voluntary.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "A Commonwealth é uma associação voluntária e não tem poder legal sobre os membros.",
+"id": 41
+},
+{
+"c": 3,
+"q": "In which part of the UK is St Patrick's Day an official public holiday?",
+"o": [
+"Scotland",
+"Wales",
+"Northern Ireland",
+"England"
+],
+"a": [
+2
+],
+"e": "Na Irlanda do Norte. St Andrew's Day é feriado opcional na Escócia.",
+"id": 42
+},
+{
+"q": "Where is Stonehenge?",
+"o": [
+"Orkney",
+"Wiltshire",
+"Kent",
+"Cornwall"
+],
+"a": [
+1
+],
+"e": "Idade da Pedra: Stonehenge é um MONUMENTO (em Wiltshire, na Inglaterra); Skara Brae é uma ALDEIA, em Orkney, ilhas ao norte da Escócia, a aldeia pré-histórica mais bem preservada do norte da Europa, que ajuda arqueólogos a entender como se vivia no fim da Idade da Pedra. Macete: SKARA ≈ “CASA” → aldeia com casas de pedra; STONEhenge = só as pedras de pé. Hadrian's Wall é dos romanos, muito depois.",
+"c": 4,
+"id": 43
+},
+{
+"q": "Skara Brae, the best-preserved prehistoric village in northern Europe, is on:",
+"o": [
+"The Isle of Man",
+"Anglesey",
+"Orkney",
+"The Isle of Wight"
+],
+"a": [
+2
+],
+"e": "Idade da Pedra: Stonehenge é um MONUMENTO (em Wiltshire, na Inglaterra); Skara Brae é uma ALDEIA, em Orkney, ilhas ao norte da Escócia, a aldeia pré-histórica mais bem preservada do norte da Europa, que ajuda arqueólogos a entender como se vivia no fim da Idade da Pedra. Macete: SKARA ≈ “CASA” → aldeia com casas de pedra; STONEhenge = só as pedras de pé. Hadrian's Wall é dos romanos, muito depois.",
+"c": 4,
+"id": 44
+},
+{
+"q": "In which year did the Romans, led by Emperor Claudius, successfully invade Britain?",
+"o": [
+"55 BC",
+"AD 43",
+"AD 410",
+"AD 789"
+],
+"a": [
+1
+],
+"e": "Júlio César tentou em 55 BC e não ficou. Claudius conseguiu em AD 43.",
+"c": 4,
+"id": 45
+},
+{
+"q": "Who was Boudicca?",
+"o": [
+"A Roman empress",
+"The queen of the Iceni, who fought the Romans",
+"A Viking leader",
+"The first Christian queen of England"
+],
+"a": [
+1
+],
+"e": "Boudicca, rainha dos Iceni (no leste da atual Inglaterra), lutou contra os romanos. A estátua dela fica na Westminster Bridge, em Londres, perto das Houses of Parliament. Macete: B de Boudicca, B de Bridge. Romanos: Júlio César tentou em 55 a.C. e falhou; o imperador Cláudio invadiu em 43 d.C.; ficaram cerca de 400 anos e saíram em 410.",
+"c": 4,
+"id": 46
+},
+{
+"q": "Hadrian's Wall was built to keep out:",
+"o": [
+"The Vikings",
+"The Picts",
+"The Normans",
+"The Saxons"
+],
+"a": [
+1
+],
+"e": "Os Picts eram os antepassados dos escoceses, no norte.",
+"c": 4,
+"id": 47
+},
+{
+"q": "For about how long did the Romans stay in Britain?",
+"o": [
+"100 years",
+"200 years",
+"400 years",
+"1,000 years"
+],
+"a": [
+2
+],
+"e": "De AD 43 até AD 410: quase 400 anos.",
+"c": 4,
+"id": 48
+},
+{
+"q": "Where was the Anglo-Saxon king buried with treasure and armour, in a ship?",
+"o": [
+"Sutton Hoo, Suffolk",
+"Skara Brae, Orkney",
+"Iona, Scotland",
+"Stonehenge, Wiltshire"
+],
+"a": [
+0
+],
+"e": "Sutton Hoo, em Suffolk: um rei anglo-saxão foi enterrado com tesouro e armadura, dentro de um navio. Macete: Sutton HOO → “HOO, que tesouro!”. Não confunda com Skara Brae (aldeia da Idade da Pedra em Orkney).",
+"c": 4,
+"id": 49
+},
+{
+"q": "Who became the first Archbishop of Canterbury?",
+"o": [
+"St Columba",
+"St Patrick",
+"St Augustine",
+"St Andrew"
+],
+"a": [
+2
+],
+"e": "Augustine levou o cristianismo ao sul. Columba fundou o mosteiro de Iona, na Escócia.",
+"c": 4,
+"id": 50
+},
+{
+"q": "Which king of Wessex defeated the Vikings?",
+"o": [
+"Alfred the Great",
+"Kenneth MacAlpin",
+"William the Conqueror",
+"Harold"
+],
+"a": [
+0
+],
+"e": "Alfred the Great. Kenneth MacAlpin uniu os povos do norte (Escócia).",
+"c": 4,
+"id": 51
+},
+{
+"q": "What happened in 1066?",
+"o": [
+"The Magna Carta was signed",
+"The Battle of Hastings: William of Normandy defeated King Harold",
+"The Romans left Britain",
+"The Black Death arrived"
+],
+"a": [
+1
+],
+"e": "Foi a última invasão bem-sucedida da Inglaterra. Está contada na Bayeux Tapestry.",
+"c": 4,
+"id": 52
+},
+{
+"q": "What was the Domesday Book?",
+"o": [
+"A book of prayers",
+"A record of towns, villages, people and animals in England, made for William the Conqueror",
+"A list of English kings",
+"The first English dictionary"
+],
+"a": [
+1
+],
+"e": "Um censo de terras e pessoas feito pelos normandos.",
+"c": 4,
+"id": 53
+},
+{
+"q": "In 1314 the Scottish, led by Robert the Bruce, defeated the English at the Battle of:",
+"o": [
+"Hastings",
+"Bannockburn",
+"Culloden",
+"Agincourt"
+],
+"a": [
+1
+],
+"e": "Bannockburn, 1314. Culloden (1746) é outra história: a derrota jacobita.",
+"c": 4,
+"id": 54
+},
+{
+"q": "In 1215, King John was forced to agree to the Magna Carta. What did it establish?",
+"o": [
+"That the king was also subject to the law",
+"That women could vote",
+"That Scotland was independent",
+"That the Church of England was created"
+],
+"a": [
+0
+],
+"e": "A Magna Carta limitou o poder do rei: nem ele estava acima da lei.",
+"c": 4,
+"id": 55
+},
+{
+"q": "Which battle did King Henry V win in 1415, during the Hundred Years War?",
+"o": [
+"Agincourt",
+"Bosworth Field",
+"Naseby",
+"Waterloo"
+],
+"a": [
+0
+],
+"e": "Agincourt. A Hundred Years War durou na verdade 116 anos.",
+"c": 4,
+"id": 56
+},
+{
+"q": "About what proportion of the population of England died in the Black Death of 1348?",
+"o": [
+"One tenth",
+"One third",
+"One half",
+"Two thirds"
+],
+"a": [
+1
+],
+"e": "Cerca de um terço.",
+"c": 4,
+"id": 57
+},
+{
+"q": "The Wars of the Roses were fought between which two families?",
+"o": [
+"The Tudors and the Stuarts",
+"The Houses of Lancaster and York",
+"The Normans and the Saxons",
+"The Stuarts and the Hanoverians"
+],
+"a": [
+1
+],
+"e": "Lancaster (rosa vermelha) contra York (rosa branca). Terminou em 1485, na Battle of Bosworth Field.",
+"c": 4,
+"id": 58
+},
+{
+"q": "Who became king after the Battle of Bosworth Field in 1485?",
+"o": [
+"Henry VIII",
+"Richard III",
+"Henry VII",
+"Edward IV"
+],
+"a": [
+2
+],
+"e": "Henry Tudor (Henry VII) é o primeiro rei Tudor: Bosworth (1485) encerra a Idade Média e abre a era Tudor. Casou com Elizabeth of York e criou a rosa Tudor, vermelha e branca. É o pai do Henry VIII.",
+"c": 4,
+"id": 59
+},
+{
+"q": "What did Henry VII do after the Wars of the Roses to strengthen the monarchy?",
+"o": [
+"He reduced the power of the nobles and built up the king's finances",
+"He broke away from the Church of Rome",
+"He defeated the Spanish Armada",
+"He united England and Scotland"
+],
+"a": [
+0
+],
+"e": "Henry VII centralizou o poder, enfraqueceu os nobres e encheu os cofres da Coroa. Quem rompeu com Roma foi o filho dele, Henry VIII.",
+"c": 4,
+"id": 60
+},
+{
+"q": "Who was the father of Henry VIII?",
+"o": [
+"Richard III",
+"Henry VII",
+"Edward IV",
+"James I"
+],
+"a": [
+1
+],
+"e": "Henry VIII é filho de Henry VII. A sequência Tudor: Henry VII → Henry VIII → Edward VI → Mary I → Elizabeth I.",
+"c": 4,
+"id": 61
+},
+{
+"q": "Why did Henry VIII break from the Church of Rome?",
+"o": [
+"The Pope refused to let him divorce Catherine of Aragon",
+"He wanted to become Pope",
+"Rome declared war on England",
+"He converted to Islam"
+],
+"a": [
+0
+],
+"e": "Henry VIII, filho de Henry VII e segundo rei Tudor (1509–1547), queria se divorciar de Catherine of Aragon. Como o Papa negou, ele criou a Church of England.",
+"c": 4,
+"id": 62
+},
+{
+"q": "Which TWO were wives of Henry VIII?",
+"o": [
+"Anne Boleyn",
+"Catherine Parr",
+"Mary, Queen of Scots",
+"Elizabeth of York"
+],
+"a": [
+0,
+1
+],
+"e": "As seis: Catherine of Aragon, Anne Boleyn, Jane Seymour, Anne of Cleves, Catherine Howard, Catherine Parr. Rima: divorced, beheaded, died, divorced, beheaded, survived.",
+"c": 4,
+"id": 63
+},
+{
+"q": "In 1588 the English defeated the Spanish Armada. Who was the monarch?",
+"o": [
+"Mary I",
+"Elizabeth I",
+"Henry VIII",
+"James I"
+],
+"a": [
+1
+],
+"e": "Elizabeth I, filha de Henry VIII e Anne Boleyn.",
+"c": 4,
+"id": 64
+},
+{
+"q": "Where was William Shakespeare born?",
+"o": [
+"London",
+"Stratford-upon-Avon",
+"Oxford",
+"Edinburgh"
+],
+"a": [
+1
+],
+"e": "Stratford-upon-Avon, em 1564.",
+"c": 4,
+"id": 65
+},
+{
+"q": "In 1603 James VI of Scotland also became king of England. What was he called there?",
+"o": [
+"James II",
+"James I",
+"Charles I",
+"William III"
+],
+"a": [
+1
+],
+"e": "James VI da Escócia = James I da Inglaterra. Ele mandou fazer a King James Bible.",
+"c": 4,
+"id": 66
+},
+{
+"q": "In the English Civil War (1642), the supporters of the king were called:",
+"o": [
+"Roundheads",
+"Cavaliers",
+"Jacobites",
+"Chartists"
+],
+"a": [
+1
+],
+"e": "Cavaliers = do rei. Roundheads = do Parlamento.",
+"c": 4,
+"id": 67
+},
+{
+"q": "What happened to King Charles I in 1649?",
+"o": [
+"He was executed",
+"He fled to France",
+"He won the Civil War",
+"He became Lord Protector"
+],
+"a": [
+0
+],
+"e": "Foi executado, e a Inglaterra virou república (a Commonwealth), liderada por Oliver Cromwell.",
+"c": 4,
+"id": 68
+},
+{
+"q": "Which TWO events happened in London in the 1660s?",
+"o": [
+"The Great Plague",
+"The Great Fire",
+"The Battle of Hastings",
+"The Black Death"
+],
+"a": [
+0,
+1
+],
+"e": "Great Plague em 1665 e Great Fire em 1666. Sir Christopher Wren reconstruiu a St Paul's Cathedral.",
+"c": 4,
+"id": 69
+},
+{
+"q": "What did the Habeas Corpus Act of 1679 guarantee?",
+"o": [
+"Free education",
+"That no one could be held unlawfully, without being taken to court",
+"Votes for women",
+"Freedom of religion"
+],
+"a": [
+1
+],
+"e": "Ninguém pode ficar preso sem passar por um tribunal.",
+"c": 4,
+"id": 70
+},
+{
+"q": "In the 'Glorious Revolution' of 1688, who was invited to become king?",
+"o": [
+"William of Orange",
+"George I",
+"Charles II",
+"Oliver Cromwell"
+],
+"a": [
+0
+],
+"e": "William of Orange, que reinou com Mary II. Em 1690 venceu James II na Battle of the Boyne, na Irlanda.",
+"c": 4,
+"id": 71
+},
+{
+"q": "What did the Act of Union of 1707 create?",
+"o": [
+"The United Kingdom of Great Britain and Ireland",
+"The Kingdom of Great Britain (England, Wales and Scotland)",
+"The Commonwealth",
+"The Church of Scotland"
+],
+"a": [
+1
+],
+"e": "1707: Inglaterra + Escócia = Kingdom of Great Britain. A Irlanda só entra em 1801.",
+"c": 4,
+"id": 72
+},
+{
+"q": "Who is generally regarded as the first Prime Minister?",
+"o": [
+"Winston Churchill",
+"Sir Robert Walpole",
+"William Pitt",
+"Oliver Cromwell"
+],
+"a": [
+1
+],
+"e": "Sir Robert Walpole, de 1721 a 1742, no reinado de George I.",
+"c": 4,
+"id": 73
+},
+{
+"q": "In 1746, Charles Edward Stuart (Bonnie Prince Charlie) was defeated at the Battle of:",
+"o": [
+"Bannockburn",
+"Culloden",
+"Bosworth Field",
+"the Boyne"
+],
+"a": [
+1
+],
+"e": "Culloden, na Escócia, encerrou a revolta jacobita.",
+"c": 4,
+"id": 74
+},
+{
+"q": "Which Scottish poet wrote 'Auld Lang Syne'?",
+"o": [
+"Walter Scott",
+"Robert Burns",
+"Robert Louis Stevenson",
+"Adam Smith"
+],
+"a": [
+1
+],
+"e": "Robert Burns, o 'Bard'. A canção é cantada no Ano Novo (Hogmanay).",
+"c": 4,
+"id": 75
+},
+{
+"q": "Which TWO were thinkers of the Enlightenment?",
+"o": [
+"Adam Smith",
+"David Hume",
+"Oliver Cromwell",
+"Henry VIII"
+],
+"a": [
+0,
+1
+],
+"e": "Adam Smith (economia) e David Hume (filosofia), ambos escoceses. James Watt, da máquina a vapor, também é dessa época.",
+"c": 4,
+"id": 76
+},
+{
+"q": "Who developed the steam engine further, helping power the Industrial Revolution?",
+"o": [
+"James Watt",
+"Richard Arkwright",
+"Isambard Kingdom Brunel",
+"Henry Bessemer"
+],
+"a": [
+0
+],
+"e": "James Watt. Arkwright: máquinas têxteis. Bessemer: aço barato. Brunel: ferrovias e pontes.",
+"c": 4,
+"id": 77
+},
+{
+"q": "In which year did it become illegal to trade slaves in British ships or ports?",
+"o": [
+"1707",
+"1807",
+"1833",
+"1918"
+],
+"a": [
+1
+],
+"e": "1807 proibiu o comércio. Em 1833 a escravidão foi abolida em todo o Império. William Wilberforce liderou a campanha.",
+"c": 4,
+"id": 78
+},
+{
+"q": "Admiral Nelson was killed at the Battle of Trafalgar in 1805. Where is his monument?",
+"o": [
+"Trafalgar Square, London",
+"Edinburgh Castle",
+"Westminster Abbey",
+"Hyde Park"
+],
+"a": [
+0
+],
+"e": "Nelson's Column, em Trafalgar Square.",
+"c": 4,
+"id": 79
+},
+{
+"q": "Who defeated Napoleon at the Battle of Waterloo in 1815?",
+"o": [
+"Admiral Nelson",
+"The Duke of Wellington",
+"Winston Churchill",
+"Robert Walpole"
+],
+"a": [
+1
+],
+"e": "Duke of Wellington, que depois foi primeiro-ministro.",
+"c": 4,
+"id": 80
+},
+{
+"q": "The Act of Union of 1800/1801 joined which country to Great Britain to create the United Kingdom?",
+"o": [
+"Wales",
+"Scotland",
+"Ireland",
+"The Isle of Man"
+],
+"a": [
+2
+],
+"e": "1801: Great Britain + Ireland = United Kingdom.",
+"c": 4,
+"id": 81
+},
+{
+"q": "How long did Queen Victoria reign?",
+"o": [
+"About 30 years",
+"Almost 64 years (1837–1901)",
+"About 45 years",
+"Over 70 years"
+],
+"a": [
+1
+],
+"e": "Quase 64 anos. Só Elizabeth II reinou mais tempo.",
+"c": 4,
+"id": 82
+},
+{
+"q": "What caused the famine in Ireland in the mid-1840s?",
+"o": [
+"War with France",
+"The failure of the potato crops",
+"A long drought",
+"The Black Death"
+],
+"a": [
+1
+],
+"e": "A praga da batata. Milhões morreram ou emigraram.",
+"c": 4,
+"id": 83
+},
+{
+"q": "Who is known for founding modern nursing after the Crimean War?",
+"o": [
+"Emmeline Pankhurst",
+"Florence Nightingale",
+"Mary Seacole",
+"Queen Victoria"
+],
+"a": [
+1
+],
+"e": "Florence Nightingale. Em 1860 fundou a escola de enfermagem no St Thomas' Hospital, em Londres.",
+"c": 4,
+"id": 84
+},
+{
+"q": "Who built the Great Western Railway?",
+"o": [
+"James Watt",
+"Isambard Kingdom Brunel",
+"George Stephenson",
+"Alexander Fleming"
+],
+"a": [
+1
+],
+"e": "Brunel também fez túneis, pontes e navios.",
+"c": 4,
+"id": 85
+},
+{
+"q": "Who led the suffragettes, campaigning for votes for women?",
+"o": [
+"Florence Nightingale",
+"Emmeline Pankhurst",
+"Margaret Thatcher",
+"Queen Victoria"
+],
+"a": [
+1
+],
+"e": "Emmeline Pankhurst.",
+"c": 4,
+"id": 86
+},
+{
+"q": "In 1918, women gained the right to vote at what age?",
+"o": [
+"18",
+"21",
+"30",
+"25"
+],
+"a": [
+2
+],
+"e": "Em 1918, mulheres com 30 anos ou mais. Em 1928, a idade foi igualada à dos homens: 21.",
+"c": 4,
+"id": 87
+},
+{
+"q": "When did the First World War end?",
+"o": [
+"11am on 11 November 1918",
+"6 June 1944",
+"1 September 1939",
+"8 May 1945"
+],
+"a": [
+0
+],
+"e": "11 horas do dia 11 do mês 11 de 1918. Por isso o Remembrance Day é em novembro.",
+"c": 4,
+"id": 88
+},
+{
+"q": "On the first day of the Battle of the Somme (1916), the British suffered about how many casualties?",
+"o": [
+"6,000",
+"60,000",
+"600,000",
+"6 million"
+],
+"a": [
+1
+],
+"e": "Cerca de 60 mil no primeiro dia.",
+"c": 4,
+"id": 89
+},
+{
+"q": "In 1922, Ireland became two countries. Which part stayed in the UK?",
+"o": [
+"The south",
+"Northern Ireland (six counties in the north)",
+"Dublin",
+"None"
+],
+"a": [
+1
+],
+"e": "Os seis condados do norte. O sul virou o Irish Free State, depois a República da Irlanda.",
+"c": 4,
+"id": 90
+},
+{
+"q": "Who discovered penicillin in 1928?",
+"o": [
+"Alexander Fleming",
+"Alan Turing",
+"John Logie Baird",
+"Frank Whittle"
+],
+"a": [
+0
+],
+"e": "Alexander Fleming, escocês.",
+"c": 4,
+"id": 91
+},
+{
+"q": "Which event started the Second World War in 1939?",
+"o": [
+"Germany invaded Poland",
+"Japan attacked Pearl Harbor",
+"Germany invaded France",
+"Italy invaded Ethiopia"
+],
+"a": [
+0
+],
+"e": "A Alemanha invadiu a Polônia, e o Reino Unido declarou guerra.",
+"c": 4,
+"id": 92
+},
+{
+"q": "Who became Prime Minister in 1940 and led Britain during the Second World War?",
+"o": [
+"Neville Chamberlain",
+"Clement Attlee",
+"Winston Churchill",
+"Margaret Thatcher"
+],
+"a": [
+2
+],
+"e": "Winston Churchill. Frase famosa: 'We shall fight on the beaches'.",
+"c": 4,
+"id": 93
+},
+{
+"q": "What happened at Dunkirk in 1940?",
+"o": [
+"Many civilian boats helped rescue over 300,000 soldiers from France",
+"The Allies landed in Normandy",
+"The RAF won the Battle of Britain",
+"Germany surrendered"
+],
+"a": [
+0
+],
+"e": "O 'espírito de Dunkirk': barcos civis ajudaram a resgatar os soldados.",
+"c": 4,
+"id": 94
+},
+{
+"q": "What was D-Day (6 June 1944)?",
+"o": [
+"The end of the war in Europe",
+"The Allied landings in Normandy",
+"The Battle of Britain",
+"The bombing of London"
+],
+"a": [
+1
+],
+"e": "O desembarque aliado na Normandia, França.",
+"c": 4,
+"id": 95
+},
+{
+"q": "The National Health Service (NHS) began in 1948. Which minister led its creation?",
+"o": [
+"Winston Churchill",
+"Aneurin (Nye) Bevan",
+"William Beveridge",
+"R A Butler"
+],
+"a": [
+1
+],
+"e": "Bevan, no governo Attlee. Beveridge fez o relatório que inspirou o welfare state; Butler, a lei de educação de 1944.",
+"c": 4,
+"id": 96
+},
+{
+"q": "Which TWO were British inventions of the 20th century?",
+"o": [
+"The jet engine",
+"The cash machine (ATM)",
+"The telephone",
+"The printing press"
+],
+"a": [
+0,
+1
+],
+"e": "Jet engine (Frank Whittle) e ATM (James Goodfellow). Também: TV (Baird), radar (Watson-Watt), hovercraft (Cockerell).",
+"c": 4,
+"id": 97
+},
+{
+"q": "Who invented the World Wide Web?",
+"o": [
+"Alan Turing",
+"Sir Tim Berners-Lee",
+"John Logie Baird",
+"Peter Higgs"
+],
+"a": [
+1
+],
+"e": "Tim Berners-Lee, em 1990. Turing criou a ideia do computador moderno (Turing machine).",
+"c": 4,
+"id": 98
+},
+{
+"q": "Who was the first woman Prime Minister of the UK?",
+"o": [
+"Theresa May",
+"Margaret Thatcher",
+"Queen Victoria",
+"Emmeline Pankhurst"
+],
+"a": [
+1
+],
+"e": "Margaret Thatcher, de 1979 a 1990.",
+"c": 4,
+"id": 99
+},
+{
+"q": "In 1996, scientists in Scotland were the first to clone a mammal. What was it?",
+"o": [
+"A dog called Rex",
+"Dolly the sheep",
+"A cow called Daisy",
+"A mouse"
+],
+"a": [
+1
+],
+"e": "Dolly, a ovelha, no Roslin Institute, perto de Edimburgo.",
+"c": 4,
+"id": 100
+},
+{
+"q": "Which agreement in 1998 helped bring peace to Northern Ireland?",
+"o": [
+"The Act of Union",
+"The Good Friday Agreement",
+"The Magna Carta",
+"The Treaty of Rome"
+],
+"a": [
+1
+],
+"e": "Good Friday Agreement, assinado em uma Sexta-Feira Santa.",
+"c": 4,
+"id": 101
+},
+{
+"q": "Is the following statement TRUE or FALSE? 'The Falklands War was fought against Argentina in 1982.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Verdadeiro. A Argentina invadiu as Falklands, e o Reino Unido as retomou.",
+"c": 4,
+"id": 102
+},
+{
+"c": 2,
+"q": "Is the following statement TRUE or FALSE? 'Everyone in the UK has the legal right to choose their religion, or to choose not to practise a religion.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Liberdade de crença inclui não ter religião nenhuma.",
+"id": 103
+},
+{
+"c": 2,
+"q": "Is the following statement TRUE or FALSE? 'British society is founded on fundamental values and principles which all those living in the UK should respect and support.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "É a frase de abertura do capítulo 2 do livro oficial.",
+"id": 104
+},
+{
+"c": 2,
+"q": "Which TWO are rights shared by all those living in the UK?",
+"o": [
+"Freedom from unfair discrimination",
+"A right to a fair trial",
+"A right to free housing",
+"A right to free travel abroad"
+],
+"a": [
+0,
+1
+],
+"e": "Iguala (sem discriminação) e Julga (julgamento justo) estão nos 5 direitos.",
+"id": 105
+},
+{
+"c": 2,
+"q": "Is the following statement TRUE or FALSE? 'At a citizenship ceremony, new citizens make an oath or affirmation and a pledge.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Oath OU affirmation (escolhe um) + pledge (todos fazem).",
+"id": 106
+},
+{
+"c": 2,
+"q": "Is the following statement TRUE or FALSE? 'In the UK, it is acceptable to treat people unfairly because of their religion.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "Discriminar por religião é ilegal. Tolerância é um dos 5 princípios.",
+"id": 107
+},
+{
+"c": 2,
+"q": "What do the oath of allegiance and the affirmation of allegiance have in common?",
+"o": [
+"Both are promises of loyalty to the monarch",
+"Both mention God",
+"Both are made only by children",
+"Both are optional at the ceremony"
+],
+"a": [
+0
+],
+"e": "Os dois juram lealdade ao rei. Só o oath menciona Deus.",
+"id": 108
+},
+{
+"c": 3,
+"q": "Is the following statement TRUE or FALSE? 'The Channel Islands and the Isle of Man are not part of the UK. They are Crown dependencies.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Têm governo próprio, mas pertencem à Coroa.",
+"id": 109
+},
+{
+"c": 3,
+"q": "Which TWO are patron saints of nations of the UK?",
+"o": [
+"St David",
+"St Andrew",
+"St Christopher",
+"St Paul"
+],
+"a": [
+0,
+1
+],
+"e": "David (Gales), Andrew (Escócia), George (Inglaterra) e Patrick (Irlanda do Norte).",
+"id": 110
+},
+{
+"c": 3,
+"q": "Is the following statement TRUE or FALSE? 'The cross of St Andrew is a white diagonal cross on a blue background.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "É o Saltire, a bandeira da Escócia.",
+"id": 111
+},
+{
+"c": 3,
+"q": "Is the following statement TRUE or FALSE? 'St George's Day is a public holiday in England.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "St George's e St David's não são feriados. St Patrick's é feriado na Irlanda do Norte; St Andrew's, opcional na Escócia.",
+"id": 112
+},
+{
+"c": 3,
+"q": "Which flag is NOT included in the Union Flag?",
+"o": [
+"The flag of Wales",
+"The cross of St George",
+"The cross of St Andrew",
+"The cross of St Patrick"
+],
+"a": [
+0
+],
+"e": "O dragão galês não está na Union Jack.",
+"id": 113
+},
+{
+"c": 3,
+"q": "Is the following statement TRUE or FALSE? 'England has its own devolved parliament separate from Westminster.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "As leis da Inglaterra são feitas direto em Westminster.",
+"id": 114
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'Hadrian's Wall was built to keep out the Picts.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Os Picts eram os antepassados dos escoceses.",
+"id": 115
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'The Bayeux Tapestry tells the story of the Battle of Hastings.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Um bordado de 1066, hoje na França.",
+"id": 116
+},
+{
+"c": 4,
+"q": "Who wrote 'The Canterbury Tales'?",
+"o": [
+"Geoffrey Chaucer",
+"William Shakespeare",
+"Robert Burns",
+"William Caxton"
+],
+"a": [
+0
+],
+"e": "Chaucer: peregrinos a caminho de Canterbury. Caxton imprimiu o livro.",
+"id": 117
+},
+{
+"c": 4,
+"q": "Who was the first person in England to print books using a printing press?",
+"o": [
+"William Caxton",
+"Geoffrey Chaucer",
+"Isaac Newton",
+"Samuel Pepys"
+],
+"a": [
+0
+],
+"e": "William Caxton, por volta de 1470.",
+"id": 118
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'The Hundred Years War lasted exactly 100 years.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "Durou 116 anos.",
+"id": 119
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'Henry VII was the first king of the House of Tudor.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Venceu Bosworth em 1485 e começou a dinastia.",
+"id": 120
+},
+{
+"c": 4,
+"q": "Which TWO of the following were children of Henry VIII?",
+"o": [
+"Elizabeth I",
+"Edward VI",
+"Mary, Queen of Scots",
+"James I"
+],
+"a": [
+0,
+1
+],
+"e": "Os três filhos, na ordem em que reinaram: Edward VI → Mary I → Elizabeth I. Macete: E-M-E. Pegadinha: Mary, Queen of Scots NÃO é filha de Henry VIII; era prima de Elizabeth.",
+"id": 121
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'Queen Mary I was a devout Catholic who persecuted Protestants.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Por isso o apelido 'Bloody Mary'.",
+"id": 122
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'Elizabeth I married and had several children.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "Nunca se casou e não teve filhos. A coroa passou para James VI da Escócia.",
+"id": 123
+},
+{
+"c": 4,
+"q": "Who was one of the founders of England's naval tradition and sailed around the world in the Golden Hind?",
+"o": [
+"Sir Francis Drake",
+"Admiral Nelson",
+"Sir Walter Raleigh",
+"Captain Cook"
+],
+"a": [
+0
+],
+"e": "Sir Francis Drake, na época de Elizabeth I.",
+"id": 124
+},
+{
+"c": 4,
+"q": "Which of these is a play by William Shakespeare?",
+"o": [
+"Hamlet",
+"Under Milk Wood",
+"The Canterbury Tales",
+"The Jungle Book"
+],
+"a": [
+0
+],
+"e": "Under Milk Wood é de Dylan Thomas; The Jungle Book, de Kipling; The Canterbury Tales, de Chaucer.",
+"id": 125
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'Mary, Queen of Scots was a Protestant.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "Era católica e foi executada a mando de Elizabeth I.",
+"id": 126
+},
+{
+"c": 4,
+"q": "What were the 'plantations' in Ireland?",
+"o": [
+"Land given to Protestant settlers from England and Scotland",
+"Large farms growing potatoes",
+"Royal gardens in Dublin",
+"Catholic monasteries"
+],
+"a": [
+0
+],
+"e": "No reinado de James I, protestantes da Inglaterra e da Escócia receberam terras de católicos, sobretudo em Ulster, no norte. Macete: “plantaram” protestantes no Ulster; é a raiz da divisão da Irlanda do Norte.",
+"id": 127
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'The King James Bible was produced during the reign of James I.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Também chamada de Authorized Version.",
+"id": 128
+},
+{
+"c": 4,
+"q": "In the English Civil War, who were the Roundheads?",
+"o": [
+"Supporters of Parliament",
+"Supporters of the king",
+"Scottish soldiers",
+"French soldiers"
+],
+"a": [
+0
+],
+"e": "Roundheads = Parlamento. Cavaliers = rei.",
+"id": 129
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'After Charles I was executed, England became a republic called the Commonwealth.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "De 1649 a 1660, governada por Oliver Cromwell.",
+"id": 130
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'Oliver Cromwell was given the title of Lord Protector.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Governou até morrer, em 1658.",
+"id": 131
+},
+{
+"c": 4,
+"q": "Which king is said to have hidden in an oak tree to escape from Cromwell's army?",
+"o": [
+"Charles II",
+"Charles I",
+"James II",
+"William III"
+],
+"a": [
+0
+],
+"e": "Charles II, que voltou ao trono na Restauração de 1660.",
+"id": 132
+},
+{
+"c": 4,
+"q": "Who rebuilt St Paul's Cathedral after the Great Fire of London?",
+"o": [
+"Sir Christopher Wren",
+"Isambard Kingdom Brunel",
+"Inigo Jones",
+"Isaac Newton"
+],
+"a": [
+0
+],
+"e": "Sir Christopher Wren.",
+"id": 133
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'The Royal Society is the oldest surviving scientific society in the world.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Fundada no reinado de Charles II. Isaac Newton foi membro.",
+"id": 134
+},
+{
+"c": 4,
+"q": "Who wrote a diary describing the Great Fire of London?",
+"o": [
+"Samuel Pepys",
+"Geoffrey Chaucer",
+"Robert Walpole",
+"Christopher Wren"
+],
+"a": [
+0
+],
+"e": "Samuel Pepys.",
+"id": 135
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'William of Orange defeated James II at the Battle of the Boyne in Ireland.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "1690. Ainda é celebrada por alguns na Irlanda do Norte.",
+"id": 136
+},
+{
+"c": 4,
+"q": "Who were the Huguenots?",
+"o": [
+"French Protestants who came to Britain",
+"Scottish clan leaders",
+"Viking settlers",
+"Irish Catholic rebels"
+],
+"a": [
+0
+],
+"e": "Refugiados protestantes franceses, entre 1680 e 1720.",
+"id": 137
+},
+{
+"c": 4,
+"q": "What were the names of the two main political groups that emerged after 1688?",
+"o": [
+"Whigs and Tories",
+"Labour and Conservatives",
+"Cavaliers and Roundheads",
+"Jacobites and Hanoverians"
+],
+"a": [
+0
+],
+"e": "Whigs e Tories. Os Tories deram origem ao Partido Conservador.",
+"id": 138
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'Queen Anne had no surviving children, so the crown passed to George of Hanover.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Em 1714, George I, parente protestante da Alemanha.",
+"id": 139
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'Bonnie Prince Charlie was the grandson of James II.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Charles Edward Stuart, derrotado em Culloden (1746).",
+"id": 140
+},
+{
+"c": 4,
+"q": "What were the Highland Clearances?",
+"o": [
+"Landlords removing people from small farms to make way for sheep and cattle",
+"The building of roads in Scotland",
+"The removal of Viking settlers",
+"The draining of Scottish lakes"
+],
+"a": [
+0
+],
+"e": "Muitos escoceses emigraram para a América do Norte.",
+"id": 141
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'The Industrial Revolution was the rapid development of industry in Britain in the 18th and 19th centuries.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "A Grã-Bretanha foi o primeiro país a se industrializar.",
+"id": 142
+},
+{
+"c": 4,
+"q": "What did the Bessemer process allow?",
+"o": [
+"The mass production of steel",
+"The production of cotton cloth",
+"The printing of books",
+"The refining of oil"
+],
+"a": [
+0
+],
+"e": "Aço barato e em grande quantidade.",
+"id": 143
+},
+{
+"c": 4,
+"q": "What did William Wilberforce campaign for?",
+"o": [
+"The abolition of slavery",
+"Votes for women",
+"Free education",
+"The NHS"
+],
+"a": [
+0
+],
+"e": "Wilberforce, membro do Parlamento. Comércio abolido em 1807, escravidão em 1833.",
+"id": 144
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'The Quakers were the first organised group to campaign against slavery.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Depois veio William Wilberforce.",
+"id": 145
+},
+{
+"c": 4,
+"q": "Who opened the first curry house in Britain in 1810?",
+"o": [
+"Sake Dean Mahomet",
+"Alexander Fleming",
+"Rudyard Kipling",
+"Robert Clive"
+],
+"a": [
+0
+],
+"e": "O Hindoostane Coffee House, em Londres.",
+"id": 146
+},
+{
+"c": 4,
+"q": "What did the Reform Act of 1832 do?",
+"o": [
+"Increased the number of people with the right to vote",
+"Gave women the right to vote",
+"Abolished the House of Lords",
+"Created the NHS"
+],
+"a": [
+0
+],
+"e": "Também acabou com os 'rotten boroughs'.",
+"id": 147
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'Victoria became queen in 1837, at the age of 18.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Reinou quase 64 anos, até 1901.",
+"id": 148
+},
+{
+"c": 4,
+"q": "Where was the Great Exhibition of 1851 held?",
+"o": [
+"The Crystal Palace in Hyde Park",
+"Buckingham Palace",
+"Edinburgh Castle",
+"Windsor Castle"
+],
+"a": [
+0
+],
+"e": "Mostrou os produtos da indústria britânica.",
+"id": 149
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'In 1928, women were given the right to vote at the same age as men.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Aos 21. Em 1918 só as com 30 anos ou mais.",
+"id": 150
+},
+{
+"c": 4,
+"q": "What did the Married Women's Property Act of 1870 allow?",
+"o": [
+"Married women could keep their own earnings and property",
+"Women could vote at 21",
+"Women could become MPs",
+"Married women could divorce freely"
+],
+"a": [
+0
+],
+"e": "Antes, os bens passavam para o marido.",
+"id": 151
+},
+{
+"c": 4,
+"q": "Which writer, born in India, won the Nobel Prize in Literature in 1907?",
+"o": [
+"Rudyard Kipling",
+"Charles Dickens",
+"Robert Burns",
+"Dylan Thomas"
+],
+"a": [
+0
+],
+"e": "Kipling: The Jungle Book, Just So Stories e o poema 'If'.",
+"id": 152
+},
+{
+"c": 4,
+"q": "Where was the Boer War (1899–1902) fought?",
+"o": [
+"South Africa",
+"India",
+"Canada",
+"Ireland"
+],
+"a": [
+0
+],
+"e": "Na África do Sul, contra os colonos de origem holandesa (os bôeres). Macete: Bôer → Boa Esperança (Cabo da Boa Esperança, na África do Sul).",
+"id": 153
+},
+{
+"c": 4,
+"q": "What was the Easter Rising of 1916?",
+"o": [
+"An uprising in Dublin against British rule",
+"A strike by coal miners",
+"A religious festival",
+"A battle in France"
+],
+"a": [
+0
+],
+"e": "Revolta em Dublin. Em 1922 a Irlanda se dividiu.",
+"id": 154
+},
+{
+"c": 4,
+"q": "What was 'the Blitz'?",
+"o": [
+"The German bombing of British cities",
+"The evacuation from Dunkirk",
+"The D-Day landings",
+"An air battle over France"
+],
+"a": [
+0
+],
+"e": "Londres, Coventry e outras cidades foram bombardeadas.",
+"id": 155
+},
+{
+"c": 4,
+"q": "Who led the Labour government that came to power in 1945?",
+"o": [
+"Clement Attlee",
+"Winston Churchill",
+"Harold Wilson",
+"Aneurin Bevan"
+],
+"a": [
+0
+],
+"e": "Clement Attlee (Trabalhista, 1945–1951): estatizou carvão, ferrovias, gás, água e eletricidade; criou o welfare state, com o NHS em 1948 (Aneurin Bevan era o ministro da saúde); independência da Índia em 1947. Macete: ATTLEE → ATÉ o carvão virou do Estado. Churchill ganhou a guerra; Attlee construiu o pós-guerra.",
+"id": 156
+},
+{
+"c": 4,
+"q": "What did the Beveridge Report of 1942 recommend?",
+"o": [
+"A welfare state to fight poverty, disease and unemployment",
+"Joining the European Union",
+"Votes for women",
+"Building more railways"
+],
+"a": [
+0
+],
+"e": "Os 5 'Giant Evils': Want, Disease, Ignorance, Squalor, Idleness.",
+"id": 157
+},
+{
+"c": 4,
+"q": "What did the Education Act of 1944, introduced by R A Butler, provide?",
+"o": [
+"Free secondary education for all",
+"Free university for all",
+"Free school meals only",
+"Religious schools only"
+],
+"a": [
+0
+],
+"e": "A 'Butler Act'. Os três Bs: Beveridge, Bevan, Butler.",
+"id": 158
+},
+{
+"c": 4,
+"q": "Who was Dylan Thomas?",
+"o": [
+"A Welsh poet and writer",
+"A Scottish engineer",
+"An English Prime Minister",
+"An Irish rebel leader"
+],
+"a": [
+0
+],
+"e": "Autor de 'Under Milk Wood' e 'Do not go gentle into that good night'.",
+"id": 159
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'The UK joined the European Economic Community in 1973.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Saiu da União Europeia em 2020.",
+"id": 160
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'Margaret Thatcher was Prime Minister from 1979 to 1990.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Primeira mulher primeira-ministra, conservadora.",
+"id": 161
+},
+{
+"c": 4,
+"q": "Who developed television in the 1920s?",
+"o": [
+"John Logie Baird",
+"Robert Watson-Watt",
+"Alan Turing",
+"Tim Berners-Lee"
+],
+"a": [
+0
+],
+"e": "Escocês. Watson-Watt: radar. Turing: computador. Berners-Lee: web.",
+"id": 162
+},
+{
+"c": 4,
+"q": "Who developed radar?",
+"o": [
+"Sir Robert Watson-Watt",
+"John Logie Baird",
+"Frank Whittle",
+"Christopher Cockerell"
+],
+"a": [
+0
+],
+"e": "Em 1935. Ajudou na Battle of Britain.",
+"id": 163
+},
+{
+"c": 4,
+"q": "Who invented the hovercraft?",
+"o": [
+"Christopher Cockerell",
+"Frank Whittle",
+"James Goodfellow",
+"Peter Mansfield"
+],
+"a": [
+0
+],
+"e": "Sir Christopher Cockerell inventou o hovercraft nos anos 1950. Invenções por década: 1920s TV (Baird) e penicilina (1928, Fleming) → 1930s motor a jato (Whittle) e radar (Watson-Watt) → 1950s hovercraft (Cockerell) → 1960s Concorde, Harrier jump jet e o caixa eletrônico → 1978 primeiro bebê de proveta (IVF) → 1990 World Wide Web → 1996 ovelha Dolly. Macete: HOVERcraft flutua no meio do século, anos 1950.",
+"id": 164
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'The world's first 'test-tube baby' was born in the UK in 1978.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "IVF desenvolvida por Robert Edwards e Patrick Steptoe.",
+"id": 165
+},
+{
+"c": 4,
+"q": "Which British scientist helped invent the MRI scanner?",
+"o": [
+"Sir Peter Mansfield",
+"Sir Isaac Newton",
+"Peter Higgs",
+"Francis Crick"
+],
+"a": [
+0
+],
+"e": "Ressonância magnética.",
+"id": 166
+},
+{
+"c": 4,
+"q": "Concorde, the supersonic passenger aircraft, was developed by Britain and which other country?",
+"o": [
+"France",
+"Germany",
+"The USA",
+"Italy"
+],
+"a": [
+0
+],
+"e": "Voou pela primeira vez em 1969.",
+"id": 167
+},
+{
+"c": 4,
+"q": "Francis Crick is famous for discovering what?",
+"o": [
+"The structure of the DNA molecule",
+"Penicillin",
+"The jet engine",
+"The World Wide Web"
+],
+"a": [
+0
+],
+"e": "Em 1953, com o americano James Watson.",
+"id": 168
+},
+{
+"c": 4,
+"q": "What is Alan Turing known for?",
+"o": [
+"The Turing machine, which led to the modern computer",
+"Inventing the television",
+"Discovering penicillin",
+"Cloning Dolly the sheep"
+],
+"a": [
+0
+],
+"e": "Matemático britânico, pioneiro da computação.",
+"id": 169
+},
+{
+"c": 5,
+"q": "Which TWO are among the six religious traditions named in the handbook?",
+"o": [
+"Sikhism",
+"Buddhism",
+"Shintoism",
+"Taoism"
+],
+"a": [
+0,
+1
+],
+"e": "As 6: Christianity, Islam, Hinduism, Sikhism, Judaism, Buddhism. Cada Igreja Honra Seu Jeito Bom.",
+"id": 170
+},
+{
+"c": 5,
+"q": "Who is the head of the Church of England?",
+"o": [
+"The monarch",
+"The Archbishop of Canterbury",
+"The Prime Minister",
+"The Pope"
+],
+"a": [
+0
+],
+"e": "O monarca é o chefe; o Archbishop of Canterbury é o bispo mais importante.",
+"id": 171
+},
+{
+"c": 5,
+"q": "Which of these statements is correct?",
+"o": [
+"The Church of Scotland is a Presbyterian church and the monarch is not its head.",
+"The monarch is the head of the Church of Scotland."
+],
+"a": [
+0
+],
+"e": "A Church of Scotland não tem líder fixo e o rei não é o chefe.",
+"id": 172
+},
+{
+"c": 5,
+"q": "Who is the most senior bishop of the Church of England?",
+"o": [
+"The Archbishop of Canterbury",
+"The Archbishop of York",
+"The Bishop of London",
+"The Pope"
+],
+"a": [
+0
+],
+"e": "Archbishop of Canterbury.",
+"id": 173
+},
+{
+"c": 5,
+"q": "What does Bonfire Night commemorate?",
+"o": [
+"The failure of a plot to blow up the Houses of Parliament in 1605",
+"The end of the First World War",
+"The birthday of Robert Burns",
+"The defeat of the Spanish Armada"
+],
+"a": [
+0
+],
+"e": "5 de novembro: Gunpowder Plot de 1605, com Guy Fawkes.",
+"id": 174
+},
+{
+"c": 5,
+"q": "When is Bonfire Night?",
+"o": [
+"5 November",
+"11 November",
+"31 October",
+"30 November"
+],
+"a": [
+0
+],
+"e": "5 fogos, 11 silêncio.",
+"id": 175
+},
+{
+"c": 5,
+"q": "What happens on Remembrance Day?",
+"o": [
+"People remember those who died in wars, with two minutes' silence at 11 am",
+"People light bonfires and set off fireworks",
+"People give each other presents",
+"People wear costumes and go trick-or-treating"
+],
+"a": [
+0
+],
+"e": "11 de novembro, papoulas vermelhas e 2 minutos de silêncio às 11h.",
+"id": 176
+},
+{
+"c": 5,
+"q": "What flower is worn on Remembrance Day?",
+"o": [
+"Red poppy",
+"White rose",
+"Daffodil",
+"Thistle"
+],
+"a": [
+0
+],
+"e": "A papoula vermelha lembra os campos de batalha da Primeira Guerra.",
+"id": 177
+},
+{
+"c": 5,
+"q": "Is the following statement TRUE or FALSE? 'Halloween is a public holiday in the UK.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "31 de outubro: fantasias e trick-or-treating, mas não é feriado.",
+"id": 178
+},
+{
+"c": 5,
+"q": "What is Boxing Day?",
+"o": [
+"The day after Christmas Day",
+"The day before Christmas Day",
+"The first day of the new year",
+"A sporting event in May"
+],
+"a": [
+0
+],
+"e": "26 de dezembro. Christmas Eve é 24.",
+"id": 179
+},
+{
+"c": 5,
+"q": "What is Hogmanay?",
+"o": [
+"The New Year's Eve celebration in Scotland",
+"A Welsh music festival",
+"A Christmas tradition in England",
+"An Irish saint's day"
+],
+"a": [
+0
+],
+"e": "31 de dezembro, a grande festa escocesa.",
+"id": 180
+},
+{
+"c": 5,
+"q": "When is Burns Night celebrated?",
+"o": [
+"25 January",
+"1 March",
+"17 March",
+"30 November"
+],
+"a": [
+0
+],
+"e": "Aniversário do poeta Robert Burns. Ele não é santo.",
+"id": 181
+},
+{
+"c": 5,
+"q": "What is the Notting Hill Carnival?",
+"o": [
+"A Caribbean festival in west London on the August bank holiday weekend",
+"A flower show in Chelsea",
+"A music festival in Edinburgh",
+"A horse race in Aintree"
+],
+"a": [
+0
+],
+"e": "Um dos maiores carnavais de rua da Europa.",
+"id": 182
+},
+{
+"c": 5,
+"q": "Which is the oldest tennis tournament in the world?",
+"o": [
+"Wimbledon",
+"The US Open",
+"The French Open",
+"The Australian Open"
+],
+"a": [
+0
+],
+"e": "Wimbledon, em Londres, desde 1877.",
+"id": 183
+},
+{
+"c": 5,
+"q": "Which TWO countries play cricket for The Ashes?",
+"o": [
+"England",
+"Australia",
+"India",
+"South Africa"
+],
+"a": [
+0,
+1
+],
+"e": "Disputado desde 1882.",
+"id": 184
+},
+{
+"c": 5,
+"q": "Which sport originated in Scotland?",
+"o": [
+"Golf",
+"Cricket",
+"Rugby",
+"Tennis"
+],
+"a": [
+0
+],
+"e": "The Open Championship é o major mais antigo do golfe.",
+"id": 185
+},
+{
+"c": 5,
+"q": "Where is the Grand National horse race held?",
+"o": [
+"Aintree",
+"Ascot",
+"Silverstone",
+"Wembley"
+],
+"a": [
+0
+],
+"e": "Aintree, em abril. Royal Ascot é em junho, com o monarca.",
+"id": 186
+},
+{
+"c": 5,
+"q": "Where is the British Grand Prix (Formula 1) held?",
+"o": [
+"Silverstone",
+"Aintree",
+"Wimbledon",
+"Brands Hatch"
+],
+"a": [
+0
+],
+"e": "Silverstone.",
+"id": 187
+},
+{
+"c": 5,
+"q": "Which countries compete in the Six Nations rugby championship?",
+"o": [
+"England, Scotland, Wales, Ireland, France and Italy",
+"England, Scotland, Wales, Ireland, Australia and New Zealand",
+"England, France, Spain, Italy, Germany and Wales",
+"England, Scotland, Wales, Ireland, South Africa and France"
+],
+"a": [
+0
+],
+"e": "Seis nações europeias.",
+"id": 188
+},
+{
+"c": 5,
+"q": "In which years has London hosted the Olympic Games?",
+"o": [
+"1908, 1948 and 2012",
+"1908, 1956 and 2012",
+"1924, 1948 and 2012",
+"1948, 1972 and 2012"
+],
+"a": [
+0
+],
+"e": "08, 48, 12.",
+"id": 189
+},
+{
+"c": 5,
+"q": "Which British athlete won five Olympic gold medals in rowing in five consecutive Games?",
+"o": [
+"Sir Steve Redgrave",
+"Sir Mo Farah",
+"Sir Andy Murray",
+"Sir Bobby Charlton"
+],
+"a": [
+0
+],
+"e": "Redgrave: remo. Farah: corrida. Murray: tênis. Charlton: futebol.",
+"id": 190
+},
+{
+"c": 5,
+"q": "Which is the oldest football competition in the world?",
+"o": [
+"The FA Cup",
+"The Premier League",
+"The World Cup",
+"The Champions League"
+],
+"a": [
+0
+],
+"e": "FA Cup, 1871.",
+"id": 191
+},
+{
+"c": 5,
+"q": "Who composed 'The Planets'?",
+"o": [
+"Gustav Holst",
+"Edward Elgar",
+"Henry Purcell",
+"Benjamin Britten"
+],
+"a": [
+0
+],
+"e": "Gustav Holst (1874–1934). Macete: o O de HOLST é redondo como um planeta. Não confunda: Britten = Peter Grimes (BP); Elgar = Pomp and Circumstance; Handel = Water Music e Messiah; Purcell = Westminster Abbey.",
+"id": 192
+},
+{
+"c": 5,
+"q": "Who composed the 'Pomp and Circumstance Marches'?",
+"o": [
+"Edward Elgar",
+"Gustav Holst",
+"Ralph Vaughan Williams",
+"Henry Purcell"
+],
+"a": [
+0
+],
+"e": "Inclui 'Land of Hope and Glory'.",
+"id": 193
+},
+{
+"c": 5,
+"q": "Where is the Last Night of the Proms held?",
+"o": [
+"The Royal Albert Hall",
+"Wembley Stadium",
+"The Royal Opera House",
+"Edinburgh Castle"
+],
+"a": [
+0
+],
+"e": "BBC Proms, todo verão.",
+"id": 194
+},
+{
+"c": 5,
+"q": "Which TWO novels were written by the Brontë sisters?",
+"o": [
+"Jane Eyre",
+"Wuthering Heights",
+"Oliver Twist",
+"Pride and Prejudice"
+],
+"a": [
+0,
+1
+],
+"e": "Oliver Twist é de Dickens; Pride and Prejudice é de Jane Austen.",
+"id": 195
+},
+{
+"c": 5,
+"q": "What is the Booker Prize?",
+"o": [
+"An annual prize for fiction written in English",
+"A prize for modern art",
+"A prize for film and television",
+"A prize for scientific research"
+],
+"a": [
+0
+],
+"e": "Turner Prize = arte; BAFTA = cinema e TV.",
+"id": 196
+},
+{
+"c": 5,
+"q": "Which prize is awarded each year for contemporary art and is named after a famous painter?",
+"o": [
+"The Turner Prize",
+"The Booker Prize",
+"The Constable Award",
+"The BAFTA"
+],
+"a": [
+0
+],
+"e": "J.M.W. Turner.",
+"id": 197
+},
+{
+"c": 5,
+"q": "Who is the official poet of the UK called?",
+"o": [
+"The Poet Laureate",
+"The Bard",
+"The Chancellor",
+"The Speaker"
+],
+"a": [
+0
+],
+"e": "O poeta oficial do Reino Unido, nomeado pelo monarca.",
+"id": 198
+},
+{
+"c": 5,
+"q": "Which modern architect designed the Gherkin in London?",
+"o": [
+"Sir Norman Foster",
+"Sir Christopher Wren",
+"Inigo Jones",
+"Isambard Kingdom Brunel"
+],
+"a": [
+0
+],
+"e": "Foster também fez o novo Wembley.",
+"id": 199
+},
+{
+"c": 5,
+"q": "Which is the largest arts festival in the world, held every August?",
+"o": [
+"The Edinburgh Festival",
+"Glastonbury",
+"The Notting Hill Carnival",
+"The Chelsea Flower Show"
+],
+"a": [
+0
+],
+"e": "Edimburgo, em agosto.",
+"id": 200
+},
+{
+"c": 5,
+"q": "What does BAFTA stand for?",
+"o": [
+"British Academy of Film and Television Arts",
+"British Association of Fine and Theatre Arts",
+"British Authors' Fiction and Theatre Award",
+"British Academy of Fashion and Textile Arts"
+],
+"a": [
+0
+],
+"e": "Os principais prêmios britânicos de cinema e TV.",
+"id": 201
+},
+{
+"c": 5,
+"q": "Which TWO are famous British film directors?",
+"o": [
+"Sir Alfred Hitchcock",
+"Sir Ridley Scott",
+"Sir Norman Foster",
+"Sir Steve Redgrave"
+],
+"a": [
+0,
+1
+],
+"e": "Foster é arquiteto; Redgrave, remador.",
+"id": 202
+},
+{
+"c": 5,
+"q": "Who published the theory of evolution by natural selection in 1859?",
+"o": [
+"Charles Darwin",
+"Isaac Newton",
+"Michael Faraday",
+"Francis Crick"
+],
+"a": [
+0
+],
+"e": "Darwin = evolução.",
+"id": 203
+},
+{
+"c": 5,
+"q": "Who made important breakthroughs in electricity?",
+"o": [
+"Michael Faraday",
+"Charles Darwin",
+"James Watt",
+"John Logie Baird"
+],
+"a": [
+0
+],
+"e": "Faraday = Força elétrica.",
+"id": 204
+},
+{
+"c": 5,
+"q": "Who invented the telephone in 1876?",
+"o": [
+"Alexander Graham Bell",
+"John Logie Baird",
+"Tim Berners-Lee",
+"Frank Whittle"
+],
+"a": [
+0
+],
+"e": "Bell = Bip do telefone.",
+"id": 205
+},
+{
+"c": 5,
+"q": "Between which ages is state education compulsory in the UK?",
+"o": [
+"5 and 16",
+"4 and 14",
+"6 and 18",
+"3 and 15"
+],
+"a": [
+0
+],
+"e": "Primary 5–11, secondary 11–16.",
+"id": 206
+},
+{
+"c": 5,
+"q": "Where is the famous flower show run by the Royal Horticultural Society held?",
+"o": [
+"Chelsea",
+"Edinburgh",
+"Cardiff",
+"Belfast"
+],
+"a": [
+0
+],
+"e": "Chelsea Flower Show.",
+"id": 207
+},
+{
+"c": 6,
+"q": "How many Members of Parliament are there in the House of Commons?",
+"o": [
+"650",
+"500",
+"129",
+"800"
+],
+"a": [
+0
+],
+"e": "650 MPs, cada um representa uma constituency.",
+"id": 208
+},
+{
+"c": 6,
+"q": "Is the following statement TRUE or FALSE? 'The UK has a single written constitution.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "É uncodified: Magna Carta, Bill of Rights, common law, Acts of Parliament e convenções.",
+"id": 209
+},
+{
+"c": 6,
+"q": "Which TWO are sources of the UK constitution?",
+"o": [
+"Magna Carta",
+"Constitutional conventions",
+"The American Declaration of Independence",
+"The Treaty of Rome"
+],
+"a": [
+0,
+1
+],
+"e": "Também o Bill of Rights, a common law e os Acts of Parliament.",
+"id": 210
+},
+{
+"c": 6,
+"q": "What is Royal Assent?",
+"o": [
+"The monarch's agreement that turns a bill into an Act of Parliament",
+"The coronation of a new monarch",
+"The opening of a new session of Parliament",
+"A vote in the House of Lords"
+],
+"a": [
+0
+],
+"e": "Bill → Commons → Lords → Royal Assent → Act.",
+"id": 211
+},
+{
+"c": 6,
+"q": "What is a proposal for a new law called?",
+"o": [
+"A bill",
+"An act",
+"A statute",
+"A treaty"
+],
+"a": [
+0
+],
+"e": "Vira Act depois do Royal Assent.",
+"id": 212
+},
+{
+"c": 6,
+"q": "Who presides over debates in the House of Commons?",
+"o": [
+"The Speaker",
+"The Prime Minister",
+"Black Rod",
+"The monarch"
+],
+"a": [
+0
+],
+"e": "Eleito pelos MPs, imparcial.",
+"id": 213
+},
+{
+"c": 6,
+"q": "What happens to Black Rod at the State Opening of Parliament?",
+"o": [
+"The door of the Commons is shut in his face",
+"He crowns the monarch",
+"He reads the King's Speech",
+"He counts the votes"
+],
+"a": [
+0
+],
+"e": "Mostra a independência da Commons em relação ao monarca.",
+"id": 214
+},
+{
+"c": 6,
+"q": "What is a by-election?",
+"o": [
+"An election to fill a single vacant seat between general elections",
+"An election for local councillors",
+"An election held every five years",
+"An election for the Prime Minister"
+],
+"a": [
+0
+],
+"e": "Normalmente por morte ou renúncia de um MP.",
+"id": 215
+},
+{
+"c": 6,
+"q": "What is the 'first-past-the-post' system?",
+"o": [
+"The candidate with the most votes in a constituency wins",
+"Candidates need more than half of all votes",
+"Seats are shared out by percentage of votes",
+"The oldest candidate wins"
+],
+"a": [
+0
+],
+"e": "Ganha quem tem mais votos, mesmo sem maioria absoluta.",
+"id": 216
+},
+{
+"c": 6,
+"q": "How often must a general election be held?",
+"o": [
+"At least every five years",
+"Every four years exactly",
+"Every seven years",
+"Every two years"
+],
+"a": [
+0
+],
+"e": "No máximo a cada 5 anos.",
+"id": 217
+},
+{
+"c": 6,
+"q": "What is the minimum voting age in UK general elections?",
+"o": [
+"18",
+"16",
+"21",
+"17"
+],
+"a": [
+0
+],
+"e": "18 anos, desde 1969.",
+"id": 218
+},
+{
+"c": 6,
+"q": "Which TWO groups can vote in UK general elections?",
+"o": [
+"Irish citizens living in the UK",
+"Commonwealth citizens lawfully resident in the UK",
+"EU citizens living in the UK",
+"Tourists visiting the UK"
+],
+"a": [
+0,
+1
+],
+"e": "Britânicos, irlandeses e da Commonwealth. Cidadãos da UE, em geral, só em algumas locais.",
+"id": 219
+},
+{
+"c": 6,
+"q": "Where does the Prime Minister live and work?",
+"o": [
+"10 Downing Street",
+"11 Downing Street",
+"Buckingham Palace",
+"The Palace of Westminster"
+],
+"a": [
+0
+],
+"e": "10 é o chefe, 11 cuida do dinheiro.",
+"id": 220
+},
+{
+"c": 6,
+"q": "Who is the minister in charge of the economy and taxation?",
+"o": [
+"The Chancellor of the Exchequer",
+"The Home Secretary",
+"The Foreign Secretary",
+"The Speaker"
+],
+"a": [
+0
+],
+"e": "Mora no 11 Downing Street.",
+"id": 221
+},
+{
+"c": 6,
+"q": "What is the Cabinet?",
+"o": [
+"The most senior group of ministers, who meet weekly to decide policy",
+"All 650 MPs",
+"The members of the House of Lords",
+"The judges of the Supreme Court"
+],
+"a": [
+0
+],
+"e": "Chefes dos principais ministérios.",
+"id": 222
+},
+{
+"c": 6,
+"q": "What is the Shadow Cabinet?",
+"o": [
+"The Opposition's team of senior spokespeople",
+"A secret group of judges",
+"Former Prime Ministers",
+"Civil servants who advise the King"
+],
+"a": [
+0
+],
+"e": "Formado pelo segundo maior partido, a Official Opposition.",
+"id": 223
+},
+{
+"c": 6,
+"q": "Which TWO parties stand for election in Scotland and Wales respectively?",
+"o": [
+"The SNP",
+"Plaid Cymru",
+"Sinn Féin",
+"The DUP"
+],
+"a": [
+0,
+1
+],
+"e": "SNP na Escócia, Plaid Cymru em Gales. DUP e Sinn Féin são da Irlanda do Norte.",
+"id": 224
+},
+{
+"c": 6,
+"q": "How many members does the Scottish Parliament have?",
+"o": [
+"129",
+"90",
+"650",
+"60"
+],
+"a": [
+0
+],
+"e": "129 MSPs, em Holyrood, Edimburgo.",
+"id": 225
+},
+{
+"c": 6,
+"q": "How many members does the Northern Ireland Assembly have?",
+"o": [
+"108",
+"129",
+"60",
+"650"
+],
+"a": [
+0
+],
+"e": "108 MLAs no livro oficial, em Stormont.",
+"id": 226
+},
+{
+"c": 6,
+"q": "Which of these powers does the Scottish Parliament have, but the National Assembly for Wales does not?",
+"o": [
+"Criminal and civil law, with its own court system",
+"Health",
+"Education",
+"Transport"
+],
+"a": [
+0
+],
+"e": "Macete: Scotland = Sistema jurídico próprio (Sheriff, Session, Justiciary). Só o Parlamento Escocês faz leis de direito civil e penal; a Escócia tem tribunais próprios (High Court of Justiciary, Court of Session). Saúde, educação e meio ambiente o País de Gales também tem, então não servem como resposta.",
+"id": 227
+},
+{
+"c": 6,
+"q": "Which TWO are reserved matters decided by the UK Parliament at Westminster?",
+"o": [
+"Immigration",
+"Foreign affairs",
+"Education in Scotland",
+"Health in Wales"
+],
+"a": [
+0,
+1
+],
+"e": "Também defesa e a maior parte dos impostos.",
+"id": 228
+},
+{
+"c": 6,
+"q": "Which of these is a service usually run by local councils?",
+"o": [
+"Refuse collection",
+"Defence",
+"Foreign affairs",
+"Immigration"
+],
+"a": [
+0
+],
+"e": "Também escolas, bibliotecas, parques, ruas e planning permission.",
+"id": 229
+},
+{
+"c": 6,
+"q": "Is the following statement TRUE or FALSE? 'The judiciary is independent of the government.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Os juízes decidem pelo mérito, não por política.",
+"id": 230
+},
+{
+"c": 6,
+"q": "What is the highest court of appeal for civil cases in the whole UK?",
+"o": [
+"The Supreme Court",
+"The Crown Court",
+"The High Court of Justiciary",
+"The magistrates' court"
+],
+"a": [
+0
+],
+"e": "Também para casos criminais na Inglaterra, Gales e Irlanda do Norte.",
+"id": 231
+},
+{
+"c": 6,
+"q": "In England and Wales, where are minor criminal cases heard?",
+"o": [
+"Magistrates' courts",
+"The Crown Court",
+"The Supreme Court",
+"County courts"
+],
+"a": [
+0
+],
+"e": "Sem júri. Os graves vão para a Crown Court, com júri.",
+"id": 232
+},
+{
+"c": 6,
+"q": "In England and Wales, where are serious criminal cases tried before a judge and jury?",
+"o": [
+"The Crown Court",
+"Magistrates' courts",
+"County courts",
+"The Court of Session"
+],
+"a": [
+0
+],
+"e": "Crown tem coroa e júri.",
+"id": 233
+},
+{
+"c": 6,
+"q": "In England and Wales, where are most civil disputes heard?",
+"o": [
+"County courts",
+"The Crown Court",
+"Magistrates' courts",
+"The High Court of Justiciary"
+],
+"a": [
+0
+],
+"e": "Civil = disputas entre pessoas ou empresas.",
+"id": 234
+},
+{
+"c": 6,
+"q": "In Scotland, where are the more serious civil cases heard?",
+"o": [
+"The Court of Session",
+"The High Court of Justiciary",
+"The Crown Court",
+"County courts"
+],
+"a": [
+0
+],
+"e": "Tribunais da Escócia. CRIME: Justice of the Peace Court (leve) → Sheriff Court (sério) → High Court of Justiciary (gravíssimo, como homicídio). Macete: J → S → J. CÍVEL: a Sheriff Court resolve a maioria (dívidas, danos pessoais, família, contratos, divórcio); só os cíveis mais graves vão à Court of Session, em Edimburgo. Jovens: Children's Hearings. Macete: o SHERIFF é o xerife da cidade, resolve quase tudo do dia a dia; a SESSION é a sessão especial, só para os casos cíveis grandes.",
+"id": 235
+},
+{
+"c": 6,
+"q": "Who prosecutes criminal cases in England and Wales?",
+"o": [
+"The Crown Prosecution Service",
+"The local council",
+"The victim's family",
+"The Supreme Court"
+],
+"a": [
+0
+],
+"e": "O Estado (the Crown) acusa.",
+"id": 236
+},
+{
+"c": 6,
+"q": "Who do most people in England and Wales elect to set local policing priorities?",
+"o": [
+"A Police and Crime Commissioner",
+"A Chief Constable",
+"A magistrate",
+"The Home Secretary"
+],
+"a": [
+0
+],
+"e": "Reclamações vão ao Independent Office for Police Conduct.",
+"id": 237
+},
+{
+"c": 6,
+"q": "How many protected characteristics does the Equality Act 2010 identify?",
+"o": [
+"Nine",
+"Five",
+"Six",
+"Twelve"
+],
+"a": [
+0
+],
+"e": "3 grupos de 3: corpo, identidade, vida e crença.",
+"id": 238
+},
+{
+"c": 6,
+"q": "Which TWO are protected characteristics under the Equality Act 2010?",
+"o": [
+"Age",
+"Religion or belief",
+"Political party",
+"Income"
+],
+"a": [
+0,
+1
+],
+"e": "As 9: age, disability, gender reassignment, marriage and civil partnership, pregnancy and maternity, race, religion or belief, sex, sexual orientation.",
+"id": 239
+},
+{
+"c": 6,
+"q": "Which law brought the European Convention on Human Rights into UK law?",
+"o": [
+"The Human Rights Act 1998",
+"The Equality Act 2010",
+"The Bill of Rights 1689",
+"The Magna Carta"
+],
+"a": [
+0
+],
+"e": "Direito à vida, proteção contra tortura, liberdade de expressão, julgamento justo.",
+"id": 240
+},
+{
+"c": 6,
+"q": "Is the following statement TRUE or FALSE? 'Domestic violence is a criminal offence in the UK.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Há apoio para todos e uma linha de ajuda 24 horas.",
+"id": 241
+},
+{
+"c": 6,
+"q": "What does National Insurance pay for?",
+"o": [
+"The state pension and certain benefits",
+"Local services such as libraries",
+"The monarch's household",
+"Private healthcare"
+],
+"a": [
+0
+],
+"e": "O dinheiro do National Insurance paga benefícios do Estado e serviços como a state retirement pension e o NHS. Serviços locais (bibliotecas, lixo) são pagos pelo council tax.",
+"id": 242
+},
+{
+"c": 6,
+"q": "How is income tax usually collected from employees?",
+"o": [
+"Through PAYE (Pay As You Earn)",
+"By self-assessment only",
+"By the local council",
+"In cash at the post office"
+],
+"a": [
+0
+],
+"e": "Autônomos usam self-assessment.",
+"id": 243
+},
+{
+"c": 6,
+"q": "What is the minimum age to drive a car in the UK?",
+"o": [
+"17",
+"16",
+"18",
+"21"
+],
+"a": [
+0
+],
+"e": "16 para moped.",
+"id": 244
+},
+{
+"c": 6,
+"q": "When does a vehicle need its first MOT certificate?",
+"o": [
+"When it is three years old",
+"When it is one year old",
+"When it is five years old",
+"Only when it is sold"
+],
+"a": [
+0
+],
+"e": "MOT aos 3, depois todo ano.",
+"id": 245
+},
+{
+"c": 6,
+"q": "Who can be asked to serve on a jury?",
+"o": [
+"People aged 18 to 70 on the electoral register",
+"Only British citizens over 21",
+"Only lawyers",
+"People aged 16 to 65"
+],
+"a": [
+0
+],
+"e": "Pelo livro oficial, 18 a 70. Deve servir salvo dispensa.",
+"id": 246
+},
+{
+"c": 6,
+"q": "What does council tax pay for?",
+"o": [
+"Local services",
+"The NHS",
+"Defence",
+"The state pension"
+],
+"a": [
+0
+],
+"e": "Pago pelos moradores.",
+"id": 247
+},
+{
+"c": 3,
+"q": "Which TWO are British Overseas Territories?",
+"o": [
+"St Helena",
+"The Falkland Islands",
+"Jersey",
+"The Isle of Man"
+],
+"a": [
+0,
+1
+],
+"e": "Overseas Territories são ligados ao UK, mas não fazem parte dele. Jersey e Isle of Man são Crown Dependencies.",
+"id": 248
+},
+{
+"c": 4,
+"q": "Which Danish king ruled England before the Norman invasion?",
+"o": [
+"Cnut (Canute)",
+"Harold",
+"Alfred",
+"Kenneth MacAlpin"
+],
+"a": [
+0
+],
+"e": "Cnut, rei dinamarquês, pouco antes de 1066.",
+"id": 249
+},
+{
+"c": 4,
+"q": "What did the Statute of Rhuddlan of 1284 do?",
+"o": [
+"Annexed Wales to the English Crown",
+"United England and Scotland",
+"Created the Church of England",
+"Ended the Hundred Years War"
+],
+"a": [
+0
+],
+"e": "Edward I anexou Gales.",
+"id": 250
+},
+{
+"c": 4,
+"q": "In the Middle Ages, what were the three 'Estates' of the Scottish Parliament?",
+"o": [
+"The lords, the commons and the clergy",
+"The king, the queen and the bishops",
+"The judges, the army and the clergy",
+"The lords, the knights and the merchants"
+],
+"a": [
+0
+],
+"e": "Três casas: lordes, comuns e clero.",
+"id": 251
+},
+{
+"c": 4,
+"q": "In 1847, what did a new law limit?",
+"o": [
+"The hours women and children could work to 10 a day",
+"The number of children in a family",
+"The price of bread",
+"The number of MPs"
+],
+"a": [
+0
+],
+"e": "10 horas por dia.",
+"id": 252
+},
+{
+"c": 4,
+"q": "Which TWO quotations are from plays by William Shakespeare?",
+"o": [
+"'Once more unto the breach'",
+"'We are such stuff as dreams are made on'",
+"'We shall fight on the beaches'",
+"'I wandered lonely as a cloud'"
+],
+"a": [
+0,
+1
+],
+"e": "Henry V e The Tempest. 'Beaches' é de Churchill; 'lonely as a cloud', de Wordsworth.",
+"id": 253
+},
+{
+"c": 4,
+"q": "In which year did the BBC start the world's first regular television service?",
+"o": [
+"1936",
+"1922",
+"1948",
+"1953"
+],
+"a": [
+0
+],
+"e": "Rádio em 1922, TV regular em 1936.",
+"id": 254
+},
+{
+"c": 4,
+"q": "In the 1970s, many refugees of Asian origin came to the UK from which country?",
+"o": [
+"Uganda",
+"Nigeria",
+"Kenya",
+"Jamaica"
+],
+"a": [
+0
+],
+"e": "Foram expulsos de Uganda.",
+"id": 255
+},
+{
+"c": 4,
+"q": "Which aircraft, able to take off vertically, was developed in the UK?",
+"o": [
+"The Harrier jump jet",
+"Concorde",
+"The Spitfire",
+"The Hurricane"
+],
+"a": [
+0
+],
+"e": "Concorde foi com a França; Spitfire e Hurricane são da Segunda Guerra.",
+"id": 256
+},
+{
+"c": 5,
+"q": "According to the handbook (2009 Citizenship Survey), what percentage of people identified as Christian?",
+"o": [
+"70%",
+"40%",
+"50%",
+"90%"
+],
+"a": [
+0
+],
+"e": "70% cristãos; 21% sem religião.",
+"id": 257
+},
+{
+"c": 5,
+"q": "What is the Church of England called in Scotland and the United States?",
+"o": [
+"The Episcopal Church",
+"The Presbyterian Church",
+"The Methodist Church",
+"The Catholic Church"
+],
+"a": [
+0
+],
+"e": "Em outros países, Anglican.",
+"id": 258
+},
+{
+"c": 5,
+"q": "Who chairs the General Assembly of the Church of Scotland?",
+"o": [
+"The Moderator, appointed for one year",
+"The monarch",
+"The Archbishop of Canterbury",
+"The First Minister"
+],
+"a": [
+0
+],
+"e": "O Moderator preside a General Assembly e é nomeado por 1 ano. A Church of Scotland é presbiteriana e o monarca não é o chefe dela. Macete: como moderador de grupo, troca todo ano.",
+"id": 259
+},
+{
+"c": 5,
+"q": "Is the following statement TRUE or FALSE? 'There is no established Church in Wales or Northern Ireland.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Só a Inglaterra (Church of England) e, como igreja nacional, a Escócia.",
+"id": 260
+},
+{
+"c": 5,
+"q": "What is Lent?",
+"o": [
+"The 40 days before Easter",
+"The 12 days after Christmas",
+"The first week of the new year",
+"A Hindu festival of lights"
+],
+"a": [
+0
+],
+"e": "Começa na Ash Wednesday.",
+"id": 261
+},
+{
+"c": 5,
+"q": "What is the day before Lent starts called?",
+"o": [
+"Shrove Tuesday (Pancake Day)",
+"Boxing Day",
+"Ash Wednesday",
+"Good Friday"
+],
+"a": [
+0
+],
+"e": "Pancake Day. Ash Wednesday é o primeiro dia da Quaresma.",
+"id": 262
+},
+{
+"c": 5,
+"q": "Which festival is celebrated by Hindus and Sikhs and is known as the festival of lights?",
+"o": [
+"Diwali",
+"Hannukah",
+"Vaisakhi",
+"Eid al-Fitr"
+],
+"a": [
+0
+],
+"e": "Festas religiosas do livro: Diwali (hindus e sikhs, out./nov., 5 dias, festival das luzes; famoso em Leicester) · Hannukah (judeus, nov./dez., 8 DIAS; acende-se uma vela por dia no menorá) · Eid al-Fitr (muçulmanos, fim do Ramadã, o mês de jejum) · Eid ul Adha (lembra Ibrahim) · Vaisakhi (sikhs, 14 de abril). Macete: Hannukah = 8 dias = 8 velas do menorá. Pegadinha: 30 dias é o Ramadã.",
+"id": 263
+},
+{
+"c": 5,
+"q": "Which city is famous for its Diwali celebrations?",
+"o": [
+"Leicester",
+"Manchester",
+"Glasgow",
+"Cardiff"
+],
+"a": [
+0
+],
+"e": "Leicester.",
+"id": 264
+},
+{
+"c": 5,
+"q": "Which festival is celebrated by Jewish people and lasts for eight days?",
+"o": [
+"Hannukah",
+"Diwali",
+"Vaisakhi",
+"Eid ul Adha"
+],
+"a": [
+0
+],
+"e": "Festas religiosas do livro: Diwali (hindus e sikhs, out./nov., 5 dias, festival das luzes; famoso em Leicester) · Hannukah (judeus, nov./dez., 8 DIAS; acende-se uma vela por dia no menorá) · Eid al-Fitr (muçulmanos, fim do Ramadã, o mês de jejum) · Eid ul Adha (lembra Ibrahim) · Vaisakhi (sikhs, 14 de abril). Macete: Hannukah = 8 dias = 8 velas do menorá. Pegadinha: 30 dias é o Ramadã.",
+"id": 265
+},
+{
+"c": 5,
+"q": "Which festival marks the end of Ramadan?",
+"o": [
+"Eid al-Fitr",
+"Eid ul Adha",
+"Diwali",
+"Vaisakhi"
+],
+"a": [
+0
+],
+"e": "Eid al-Fitr = fim do Ramadã ('Fitr' ≈ 'fim'). Eid ul Adha lembra que Ibrahim aceitou sacrificar o filho.",
+"id": 266
+},
+{
+"c": 5,
+"q": "Vaisakhi is a festival celebrated by which religious group?",
+"o": [
+"Sikhs",
+"Muslims",
+"Jews",
+"Buddhists"
+],
+"a": [
+0
+],
+"e": "14 de abril: colheita e fundação do Khalsa.",
+"id": 267
+},
+{
+"c": 5,
+"q": "When is Valentine's Day?",
+"o": [
+"14 February",
+"1 April",
+"14 March",
+"1 May"
+],
+"a": [
+0
+],
+"e": "1º de abril é April Fool's Day.",
+"id": 268
+},
+{
+"c": 5,
+"q": "When is Mothering Sunday?",
+"o": [
+"Three weeks before Easter",
+"The third Sunday in June",
+"The first Sunday in May",
+"The Sunday after Christmas"
+],
+"a": [
+0
+],
+"e": "Father's Day é o 3º domingo de junho.",
+"id": 269
+},
+{
+"c": 5,
+"q": "When is April Fool's Day?",
+"o": [
+"1 April",
+"14 February",
+"31 October",
+"1 May"
+],
+"a": [
+0
+],
+"e": "Pegadinhas até o meio-dia.",
+"id": 270
+},
+{
+"c": 5,
+"q": "Where is the Cenotaph, where the Remembrance Day ceremony is held?",
+"o": [
+"Whitehall, London",
+"Trafalgar Square",
+"Edinburgh Castle",
+"Cardiff Bay"
+],
+"a": [
+0
+],
+"e": "Projetado por Edwin Lutyens.",
+"id": 271
+},
+{
+"c": 5,
+"q": "Which TWO are bank holidays only in Northern Ireland?",
+"o": [
+"St Patrick's Day",
+"12 July (Battle of the Boyne)",
+"2 January",
+"St Andrew's Day"
+],
+"a": [
+0,
+1
+],
+"e": "2 de janeiro é feriado na Escócia.",
+"id": 272
+},
+{
+"c": 5,
+"q": "Where did the Paralympic Games originate?",
+"o": [
+"Stoke Mandeville",
+"Wimbledon",
+"Stratford",
+"Aintree"
+],
+"a": [
+0
+],
+"e": "Com Sir Ludwig Guttmann.",
+"id": 273
+},
+{
+"c": 5,
+"q": "Where was the main Olympic site for the 2012 Games?",
+"o": [
+"Stratford, east London",
+"Wembley",
+"Greenwich",
+"Wimbledon"
+],
+"a": [
+0
+],
+"e": "Leste de Londres.",
+"id": 274
+},
+{
+"c": 5,
+"q": "Who was the first man to run a mile in under four minutes, in 1954?",
+"o": [
+"Sir Roger Bannister",
+"Mo Farah",
+"Sir Steve Redgrave",
+"Bobby Moore"
+],
+"a": [
+0
+],
+"e": "Bannister milha.",
+"id": 275
+},
+{
+"c": 5,
+"q": "Who captained the England football team that won the World Cup in 1966?",
+"o": [
+"Bobby Moore",
+"Sir Bobby Charlton",
+"David Beckham",
+"Sir Ian Botham"
+],
+"a": [
+0
+],
+"e": "Bobby Moore.",
+"id": 276
+},
+{
+"c": 5,
+"q": "Who is a Scottish former racing driver who won the Formula 1 world championship three times?",
+"o": [
+"Sir Jackie Stewart",
+"Lewis Hamilton",
+"Damon Hill",
+"Jenson Button"
+],
+"a": [
+0
+],
+"e": "Stewart, 3 títulos.",
+"id": 277
+},
+{
+"c": 5,
+"q": "Jayne Torvill and Christopher Dean won an Olympic gold medal in 1984 for which sport?",
+"o": [
+"Ice dancing",
+"Rowing",
+"Tennis",
+"Cycling"
+],
+"a": [
+0
+],
+"e": "Dança no gelo.",
+"id": 278
+},
+{
+"c": 5,
+"q": "Which Paralympian has won 16 medals, including 11 gold medals, in wheelchair racing?",
+"o": [
+"Baroness Tanni Grey-Thompson",
+"Ellie Simmonds",
+"David Weir",
+"Dame Kelly Holmes"
+],
+"a": [
+0
+],
+"e": "Também venceu a Maratona de Londres 6 vezes.",
+"id": 279
+},
+{
+"c": 5,
+"q": "Dame Kelly Holmes won two gold medals at the 2004 Olympics in which events?",
+"o": [
+"800 metres and 1,500 metres",
+"100 metres and 200 metres",
+"Heptathlon and long jump",
+"10,000 metres and 5,000 metres"
+],
+"a": [
+0
+],
+"e": "800 m e 1.500 m em Atenas 2004: provas de meia distância. Macete: 2 ouros, 2 provas de meio-fundo, nada de 100 m nem maratona. Pense em “8 e 15” (800 e 1.500).",
+"id": 280
+},
+{
+"c": 5,
+"q": "Who became the fastest person to sail around the world single-handed in 2004?",
+"o": [
+"Dame Ellen MacArthur",
+"Dame Kelly Holmes",
+"Jessica Ennis",
+"Ellie Simmonds"
+],
+"a": [
+0
+],
+"e": "Sir Francis Chichester foi o PRIMEIRO a dar a volta ao mundo velejando sozinho (1966–67). Dame Ellen MacArthur foi a mais RÁPIDA (2004). Macete: 1966 teve dois feitos ingleses, Bobby Moore ganha a Copa e Chichester sai para o mar. Redgrave é remo nas Olimpíadas, não volta ao mundo.",
+"id": 281
+},
+{
+"c": 5,
+"q": "Sir Chris Hoy has won six Olympic gold medals in which sport?",
+"o": [
+"Cycling",
+"Rowing",
+"Swimming",
+"Athletics"
+],
+"a": [
+0
+],
+"e": "Escocês.",
+"id": 282
+},
+{
+"c": 5,
+"q": "Who was the first Briton to win the Tour de France, in 2012?",
+"o": [
+"Bradley Wiggins",
+"Sir Chris Hoy",
+"Mo Farah",
+"Andy Murray"
+],
+"a": [
+0
+],
+"e": "Wiggins Tour.",
+"id": 283
+},
+{
+"c": 5,
+"q": "Who won an Olympic gold medal in the heptathlon in 2012?",
+"o": [
+"Jessica Ennis",
+"Kelly Holmes",
+"Ellie Simmonds",
+"Tanni Grey-Thompson"
+],
+"a": [
+0
+],
+"e": "Heptatlo.",
+"id": 284
+},
+{
+"c": 5,
+"q": "Ellie Simmonds is a Paralympian in which sport?",
+"o": [
+"Swimming",
+"Cycling",
+"Wheelchair racing",
+"Rowing"
+],
+"a": [
+0
+],
+"e": "A mais jovem da equipe em 2008, com 13 anos.",
+"id": 285
+},
+{
+"c": 5,
+"q": "Where was the first tennis club founded, in 1872?",
+"o": [
+"Leamington Spa",
+"Wimbledon",
+"Edinburgh",
+"Manchester"
+],
+"a": [
+0
+],
+"e": "Wimbledon é no All England Club.",
+"id": 286
+},
+{
+"c": 5,
+"q": "Which annual race is between Oxford and Cambridge universities?",
+"o": [
+"The Boat Race",
+"The Grand National",
+"The Six Nations",
+"The Open"
+],
+"a": [
+0
+],
+"e": "Remo, no Tamisa.",
+"id": 287
+},
+{
+"c": 5,
+"q": "Where is the Scottish Grand National held?",
+"o": [
+"Ayr",
+"Aintree",
+"Ascot",
+"Newmarket"
+],
+"a": [
+0
+],
+"e": "Aintree é o Grand National inglês.",
+"id": 288
+},
+{
+"c": 5,
+"q": "Where is the National Horseracing Museum?",
+"o": [
+"Newmarket",
+"Ascot",
+"Aintree",
+"Epsom"
+],
+"a": [
+0
+],
+"e": "Newmarket, Suffolk.",
+"id": 289
+},
+{
+"c": 5,
+"q": "Which composer wrote the 'Water Music' for King George I and the 'Messiah'?",
+"o": [
+"George Frederick Handel",
+"Henry Purcell",
+"Gustav Holst",
+"Benjamin Britten"
+],
+"a": [
+0
+],
+"e": "Handel, alemão, veio com os Hanover.",
+"id": 290
+},
+{
+"c": 5,
+"q": "Henry Purcell was the organist at which church?",
+"o": [
+"Westminster Abbey",
+"St Paul's Cathedral",
+"York Minster",
+"Canterbury Cathedral"
+],
+"a": [
+0
+],
+"e": "Organista da Westminster Abbey no século XVII. Macete: PURcell → PÚLpito, sempre dentro da igreja.",
+"id": 291
+},
+{
+"c": 5,
+"q": "Which composer wrote the opera 'Peter Grimes' and founded the Aldeburgh festival?",
+"o": [
+"Benjamin Britten",
+"Edward Elgar",
+"Ralph Vaughan Williams",
+"William Walton"
+],
+"a": [
+0
+],
+"e": "Aldeburgh fica em Suffolk.",
+"id": 292
+},
+{
+"c": 5,
+"q": "What is the National Eisteddfod?",
+"o": [
+"A Welsh festival of music, dance and poetry",
+"A Scottish sporting event",
+"An Irish saint's day",
+"An English flower show"
+],
+"a": [
+0
+],
+"e": "Em galês.",
+"id": 293
+},
+{
+"c": 5,
+"q": "Which TWO are famous music festivals held in the UK?",
+"o": [
+"Glastonbury",
+"The Isle of Wight Festival",
+"Edinburgh Tattoo",
+"Notting Hill Carnival"
+],
+"a": [
+0,
+1
+],
+"e": "Também o Download.",
+"id": 294
+},
+{
+"c": 5,
+"q": "What is the Mercury Music Prize awarded for?",
+"o": [
+"The best album from the UK and Ireland",
+"The best film",
+"The best novel",
+"The best play"
+],
+"a": [
+0
+],
+"e": "Os BRIT Awards são outra premiação.",
+"id": 295
+},
+{
+"c": 5,
+"q": "Who wrote musicals including 'Jesus Christ Superstar', 'Evita' and 'The Phantom of the Opera'?",
+"o": [
+"Andrew Lloyd Webber",
+"Gilbert and Sullivan",
+"Benjamin Britten",
+"William Walton"
+],
+"a": [
+0
+],
+"e": "Gilbert e Sullivan escreveram operetas como 'The Mikado'.",
+"id": 296
+},
+{
+"c": 5,
+"q": "Gilbert and Sullivan are famous for writing what?",
+"o": [
+"Comic operas such as 'HMS Pinafore' and 'The Mikado'",
+"Detective novels",
+"Children's stories",
+"War poetry"
+],
+"a": [
+0
+],
+"e": "Operetas cômicas.",
+"id": 297
+},
+{
+"c": 5,
+"q": "What is a pantomime?",
+"o": [
+"A comic theatre production at Christmas based on fairy stories",
+"A type of opera",
+"A Welsh poetry festival",
+"A sports competition"
+],
+"a": [
+0
+],
+"e": "Com plateia participando.",
+"id": 298
+},
+{
+"c": 5,
+"q": "Which famous painter is known for landscapes of Dedham Vale on the Suffolk-Essex border?",
+"o": [
+"John Constable",
+"J.M.W. Turner",
+"Thomas Gainsborough",
+"David Hockney"
+],
+"a": [
+0
+],
+"e": "Constable.",
+"id": 299
+},
+{
+"c": 5,
+"q": "Henry Moore is famous as a what?",
+"o": [
+"Sculptor",
+"Composer",
+"Architect",
+"Novelist"
+],
+"a": [
+0
+],
+"e": "Escultor de grandes figuras de bronze e pedra, de formas arredondadas. Macete: Henry MOORE → MOLDA (escultura).",
+"id": 300
+},
+{
+"c": 5,
+"q": "Who designed the Cenotaph in Whitehall and buildings in New Delhi?",
+"o": [
+"Sir Edwin Lutyens",
+"Sir Christopher Wren",
+"Augustus Pugin",
+"Robert Adam"
+],
+"a": [
+0
+],
+"e": "Lutyens.",
+"id": 301
+},
+{
+"c": 5,
+"q": "Augustus Pugin helped to design which famous building in the Gothic style?",
+"o": [
+"The Houses of Parliament",
+"St Paul's Cathedral",
+"The Gherkin",
+"Wembley Stadium"
+],
+"a": [
+0
+],
+"e": "Pugin ajudou Sir Charles Barry a projetar as Houses of Parliament no estilo gótico (século XIX). Macete: PUGIN → PARLIAMENT (P com P).",
+"id": 302
+},
+{
+"c": 5,
+"q": "Capability Brown and Gertrude Jekyll are famous for designing what?",
+"o": [
+"Gardens",
+"Furniture",
+"Cathedrals",
+"Bridges"
+],
+"a": [
+0
+],
+"e": "Lancelot 'Capability' Brown (século XVIII) desenhou os terrenos das casas de campo para parecerem NATURAIS, com grama, árvores e lagos. Ele costumava dizer que um lugar tinha 'capability' (potencial). Gertrude Jekyll veio depois e ficou famosa pelos canteiros coloridos. Macete: BROWN = marrom, cor de terra, paisagem natural. Pegadinha: Adam (Robert Adam) é arquiteto de casas, não de jardins.",
+"id": 303
+},
+{
+"c": 5,
+"q": "Thomas Chippendale was a famous designer of what?",
+"o": [
+"Furniture",
+"Ceramics",
+"Fashion",
+"Gardens"
+],
+"a": [
+0
+],
+"e": "Século XVIII. Clarice Cliff: cerâmica.",
+"id": 304
+},
+{
+"c": 5,
+"q": "Who wrote 'Pride and Prejudice'?",
+"o": [
+"Jane Austen",
+"Charlotte Brontë",
+"Thomas Hardy",
+"Charles Dickens"
+],
+"a": [
+0
+],
+"e": "Também 'Sense and Sensibility'.",
+"id": 305
+},
+{
+"c": 5,
+"q": "Which writer created the detective Sherlock Holmes?",
+"o": [
+"Sir Arthur Conan Doyle",
+"Robert Louis Stevenson",
+"Evelyn Waugh",
+"Ian Fleming"
+],
+"a": [
+0
+],
+"e": "Escocês.",
+"id": 306
+},
+{
+"c": 5,
+"q": "Who wrote 'Treasure Island' and 'Dr Jekyll and Mr Hyde'?",
+"o": [
+"Robert Louis Stevenson",
+"Sir Walter Scott",
+"Thomas Hardy",
+"Charles Dickens"
+],
+"a": [
+0
+],
+"e": "Escocês.",
+"id": 307
+},
+{
+"c": 5,
+"q": "Which book was voted the country's best-loved novel in 2003?",
+"o": [
+"The Lord of the Rings",
+"Pride and Prejudice",
+"Harry Potter",
+"Oliver Twist"
+],
+"a": [
+0
+],
+"e": "Tolkien.",
+"id": 308
+},
+{
+"c": 5,
+"q": "Which TWO are British writers who have won the Nobel Prize in Literature?",
+"o": [
+"William Golding",
+"Seamus Heaney",
+"J.K. Rowling",
+"Ian Fleming"
+],
+"a": [
+0,
+1
+],
+"e": "Também Harold Pinter.",
+"id": 309
+},
+{
+"c": 5,
+"q": "Who wrote the poem 'I wandered lonely as a cloud' about daffodils?",
+"o": [
+"William Wordsworth",
+"Lord Byron",
+"Wilfred Owen",
+"Robert Burns"
+],
+"a": [
+0
+],
+"e": "Poeta romântico inglês. Macete: Words-WORTH, 'palavras que valem' — e ele as gastou com narcisos (daffodils).",
+"id": 310
+},
+{
+"c": 5,
+"q": "Wilfred Owen and Siegfried Sassoon are known for poetry about what?",
+"o": [
+"The First World War",
+"The Industrial Revolution",
+"Scottish history",
+"Nature"
+],
+"a": [
+0
+],
+"e": "Poetas da Primeira Guerra Mundial. Macete: O-S = O Soldado.",
+"id": 311
+},
+{
+"c": 5,
+"q": "Who created the animated characters Wallace and Gromit?",
+"o": [
+"Nick Park",
+"Charlie Chaplin",
+"David Lean",
+"Alfred Hitchcock"
+],
+"a": [
+0
+],
+"e": "Animação com massinha.",
+"id": 312
+},
+{
+"c": 5,
+"q": "What are the Ealing comedies?",
+"o": [
+"British comedy films of the 1940s and 1950s",
+"Television soap operas",
+"Theatre plays in the West End",
+"Puppet shows"
+],
+"a": [
+0
+],
+"e": "Ealing Studios.",
+"id": 313
+},
+{
+"c": 5,
+"q": "What is 'Punch and Judy'?",
+"o": [
+"A traditional puppet show",
+"A musical",
+"A type of food",
+"A horse race"
+],
+"a": [
+0
+],
+"e": "Comédia tradicional.",
+"id": 314
+},
+{
+"c": 5,
+"q": "According to the handbook, who can get a free TV licence?",
+"o": [
+"People aged over 75",
+"Everyone over 60",
+"Students",
+"Nobody"
+],
+"a": [
+0
+],
+"e": "Cegos têm 50% de desconto.",
+"id": 315
+},
+{
+"c": 5,
+"q": "What is haggis?",
+"o": [
+"A traditional Scottish dish",
+"A Welsh cake",
+"A type of English pudding",
+"A Northern Irish breakfast"
+],
+"a": [
+0
+],
+"e": "Bucho de carneiro recheado.",
+"id": 316
+},
+{
+"c": 5,
+"q": "Which dish is traditionally associated with Wales?",
+"o": [
+"Welsh cakes",
+"Haggis",
+"Ulster fry",
+"Yorkshire pudding"
+],
+"a": [
+0
+],
+"e": "Bolinhos feitos na chapa.",
+"id": 317
+},
+{
+"c": 5,
+"q": "Which traditional food is associated with Northern Ireland?",
+"o": [
+"Ulster fry",
+"Haggis",
+"Welsh cakes",
+"Roast beef"
+],
+"a": [
+0
+],
+"e": "Café da manhã frito.",
+"id": 318
+},
+{
+"c": 5,
+"q": "Which traditional food is associated with England?",
+"o": [
+"Roast beef with Yorkshire pudding",
+"Haggis",
+"Welsh cakes",
+"Ulster fry"
+],
+"a": [
+0
+],
+"e": "Também fish and chips.",
+"id": 319
+},
+{
+"c": 5,
+"q": "According to the handbook, what is the minimum age to buy a National Lottery ticket?",
+"o": [
+"16",
+"18",
+"21",
+"14"
+],
+"a": [
+0
+],
+"e": "No livro, 16. Apostas em geral: 18.",
+"id": 320
+},
+{
+"c": 5,
+"q": "In a public place, what must a dog wear?",
+"o": [
+"A collar showing the owner's name and address",
+"A muzzle at all times",
+"A coat",
+"A bell"
+],
+"a": [
+0
+],
+"e": "E o dono recolhe a sujeira.",
+"id": 321
+},
+{
+"c": 5,
+"q": "When was the National Trust founded?",
+"o": [
+"1895, by three volunteers",
+"1945, by the government",
+"1066, by William the Conqueror",
+"2012, for the Olympics"
+],
+"a": [
+0
+],
+"e": "Cuida de prédios históricos, costa e campo.",
+"id": 322
+},
+{
+"c": 5,
+"q": "What is Big Ben?",
+"o": [
+"The great bell of the clock at the Houses of Parliament",
+"A mountain in Scotland",
+"A famous ship",
+"A football stadium"
+],
+"a": [
+0
+],
+"e": "A torre virou Elizabeth Tower em 2012.",
+"id": 323
+},
+{
+"c": 5,
+"q": "Where is the Eden Project?",
+"o": [
+"Cornwall",
+"Cumbria",
+"Wales",
+"Scotland"
+],
+"a": [
+0
+],
+"e": "Estufas gigantes (biomes).",
+"id": 324
+},
+{
+"c": 5,
+"q": "Where is the Giant's Causeway?",
+"o": [
+"On the north-east coast of Northern Ireland",
+"In the Lake District",
+"On the coast of Wales",
+"In the Scottish Highlands"
+],
+"a": [
+0
+],
+"e": "Giant's Causeway: na costa nordeste da Irlanda do Norte, colunas de pedra feitas de lava vulcânica, formadas há cerca de 50 milhões de anos. Macete: 50 milhões de anos = o mesmo número da população do Reino Unido em 1951 (50 milhões).",
+"id": 325
+},
+{
+"c": 5,
+"q": "Which was the first national park in Scotland?",
+"o": [
+"Loch Lomond and the Trossachs",
+"Snowdonia",
+"The Lake District",
+"The Cairngorms"
+],
+"a": [
+0
+],
+"e": "Loch Lomond é a maior extensão de água doce da Grã-Bretanha continental.",
+"id": 326
+},
+{
+"c": 5,
+"q": "Which is England's largest national park?",
+"o": [
+"The Lake District",
+"Snowdonia",
+"The Peak District",
+"Dartmoor"
+],
+"a": [
+0
+],
+"e": "Windermere é o maior lago.",
+"id": 327
+},
+{
+"c": 5,
+"q": "What is kept at the Tower of London?",
+"o": [
+"The Crown Jewels",
+"The Domesday Book",
+"The Magna Carta",
+"The Stone of Destiny"
+],
+"a": [
+0
+],
+"e": "Vigiada pelos Yeoman Warders (Beefeaters).",
+"id": 328
+},
+{
+"c": 6,
+"q": "When was the voting age reduced from 21 to 18?",
+"o": [
+"1969",
+"1928",
+"1918",
+"1945"
+],
+"a": [
+0
+],
+"e": "1969.",
+"id": 329
+},
+{
+"c": 6,
+"q": "According to the handbook, how many members does the Northern Ireland Assembly have?",
+"o": [
+"108",
+"90",
+"129",
+"60"
+],
+"a": [
+0
+],
+"e": "108 MLAs no livro oficial.",
+"id": 330
+},
+{
+"c": 6,
+"q": "What are 'whips' in Parliament?",
+"o": [
+"MPs responsible for discipline in their party",
+"Officers who guard the Palace",
+"Judges in the House of Lords",
+"Civil servants who write laws"
+],
+"a": [
+0
+],
+"e": "Os whips são parlamentares que cuidam da disciplina do partido e garantem que os MPs compareçam para votar. Macete: 'whip' = chicote, quem chicoteia a bancada.",
+"id": 331
+},
+{
+"c": 6,
+"q": "What is Hansard?",
+"o": [
+"The official report of what is said in Parliament",
+"A court in Scotland",
+"A political party",
+"The Prime Minister's country house"
+],
+"a": [
+0
+],
+"e": "Os debates do Parlamento são transmitidos pela TV e publicados em relatórios oficiais chamados HANSARD (encontrados em grandes bibliotecas e em www.parliament.uk). O público também pode assistir aos debates nas galerias, pedindo ao MP ou entrando na fila. Macete: HANSARD → “o Hans que ARquiva tudo o que se Diz”.",
+"id": 332
+},
+{
+"c": 6,
+"q": "What is the name of the Prime Minister's country house?",
+"o": [
+"Chequers",
+"Balmoral",
+"Windsor Castle",
+"Sandringham"
+],
+"a": [
+0
+],
+"e": "Fora de Londres.",
+"id": 333
+},
+{
+"c": 6,
+"q": "Which minister is responsible for crime, policing and immigration?",
+"o": [
+"The Home Secretary",
+"The Foreign Secretary",
+"The Chancellor of the Exchequer",
+"The Speaker"
+],
+"a": [
+0
+],
+"e": "Home = dentro de casa.",
+"id": 334
+},
+{
+"c": 6,
+"q": "Which minister is responsible for managing relationships with foreign countries?",
+"o": [
+"The Foreign Secretary",
+"The Home Secretary",
+"The Chancellor of the Exchequer",
+"The Lord Chancellor"
+],
+"a": [
+0
+],
+"e": "Foreign = fora.",
+"id": 335
+},
+{
+"c": 6,
+"q": "Since when have life peers been appointed to the House of Lords?",
+"o": [
+"1958",
+"1999",
+"1689",
+"1215"
+],
+"a": [
+0
+],
+"e": "Em 1999 os hereditários perderam o direito automático.",
+"id": 336
+},
+{
+"c": 6,
+"q": "What happens at Prime Minister's Questions?",
+"o": [
+"MPs, including the Leader of the Opposition, ask the Prime Minister questions each week",
+"The monarch questions the Prime Minister",
+"Voters question their MPs",
+"Judges question ministers"
+],
+"a": [
+0
+],
+"e": "Toda semana com o Parlamento reunido.",
+"id": 337
+},
+{
+"c": 6,
+"q": "During what hours are polling stations open on election day?",
+"o": [
+"7 am to 10 pm",
+"9 am to 5 pm",
+"8 am to 8 pm",
+"6 am to midnight"
+],
+"a": [
+0
+],
+"e": "Vota-se das 7 às 10.",
+"id": 338
+},
+{
+"c": 6,
+"q": "Is the following statement TRUE or FALSE? 'Members of the House of Lords can vote in general elections.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "Membros da House of Lords não votam nas eleições gerais.",
+"id": 339
+},
+{
+"c": 6,
+"q": "Which TWO groups cannot stand for election as an MP?",
+"o": [
+"Members of the armed forces",
+"Civil servants",
+"Commonwealth citizens over 18",
+"Irish citizens over 18"
+],
+"a": [
+0,
+1
+],
+"e": "Também condenados por certos crimes.",
+"id": 340
+},
+{
+"c": 6,
+"q": "Which of the following organisations has no legislative authority to make laws but drafts conventions and charters, such as the European Convention on Human Rights?",
+"o": [
+"The Council of Europe",
+"The European Union",
+"NATO",
+"UNESCO"
+],
+"a": [
+0
+],
+"e": "Council of Europe: não faz leis, redige convenções.",
+"id": 341
+},
+{
+"c": 6,
+"q": "Which treaty founded the European Economic Community in 1957?",
+"o": [
+"The Treaty of Rome",
+"The Treaty of Paris",
+"The Treaty of Versailles",
+"The Good Friday Agreement"
+],
+"a": [
+0
+],
+"e": "Com 6 países; o UK entrou em 1973.",
+"id": 342
+},
+{
+"c": 6,
+"q": "What is NATO?",
+"o": [
+"A group of European and North American countries that have agreed to help each other if attacked",
+"A trade agreement between EU countries",
+"A human rights court",
+"A UN agency for education"
+],
+"a": [
+0
+],
+"e": "Defesa mútua.",
+"id": 343
+},
+{
+"c": 6,
+"q": "According to the handbook, how many member states does the Commonwealth have?",
+"o": [
+"54",
+"25",
+"100",
+"15"
+],
+"a": [
+0
+],
+"e": "54 no livro.",
+"id": 344
+},
+{
+"c": 6,
+"q": "Which TWO are roles of the police?",
+"o": [
+"Protect life and property",
+"Prevent and detect crime",
+"Make new laws",
+"Decide sentences in court"
+],
+"a": [
+0,
+1
+],
+"e": "Também evitar distúrbios.",
+"id": 345
+},
+{
+"c": 6,
+"q": "What are PCSOs?",
+"o": [
+"Police Community Support Officers",
+"Prime Ministers' Cabinet Senior Officials",
+"Public Court Service Officers",
+"Parliamentary Committee Staff"
+],
+"a": [
+0
+],
+"e": "Police Community Support Officers: patrulham as ruas, ajudam a polícia e participam de eventos. Macete: Support = apoio, não são policiais completos.",
+"id": 346
+},
+{
+"c": 6,
+"q": "Is the following statement TRUE or FALSE? 'Selling tobacco products to anyone under the age of 18 is a crime.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Comprar álcool para menores também.",
+"id": 347
+},
+{
+"c": 6,
+"q": "Is the following statement TRUE or FALSE? 'Smoking in almost every enclosed public place is against the law.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Lei antifumo.",
+"id": 348
+},
+{
+"c": 6,
+"q": "Is the following statement TRUE or FALSE? 'Forced marriage is a criminal offence in the UK.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Existem Forced Marriage Protection Orders.",
+"id": 349
+},
+{
+"c": 6,
+"q": "Who usually hears cases in a magistrates' court?",
+"o": [
+"Magistrates, who are usually unpaid and do not need legal qualifications",
+"A judge and a jury of 12",
+"Members of the House of Lords",
+"The Supreme Court"
+],
+"a": [
+0
+],
+"e": "Na Escócia: Justice of the Peace Court.",
+"id": 350
+},
+{
+"c": 6,
+"q": "How many people sit on a jury in Scotland?",
+"o": [
+"15",
+"12",
+"10",
+"21"
+],
+"a": [
+0
+],
+"e": "12 na Inglaterra, Gales e Irlanda do Norte.",
+"id": 351
+},
+{
+"c": 6,
+"q": "Which TWO verdicts are possible in Scottish courts, as well as 'not guilty'?",
+"o": [
+"Guilty",
+"Not proven",
+"Innocent until proven",
+"Dismissed"
+],
+"a": [
+0,
+1
+],
+"e": "Três veredictos: guilty, not guilty, not proven.",
+"id": 352
+},
+{
+"c": 6,
+"q": "Youth courts hear cases involving people of what age?",
+"o": [
+"10 to 17",
+"5 to 15",
+"12 to 21",
+"16 to 18"
+],
+"a": [
+0
+],
+"e": "Jovens infratores.",
+"id": 353
+},
+{
+"c": 6,
+"q": "What is the small claims procedure?",
+"o": [
+"An informal way of helping people settle minor disputes without a lawyer",
+"A way to make complaints against the police",
+"A type of criminal trial",
+"A process for paying council tax"
+],
+"a": [
+0
+],
+"e": "No livro: até £10.000 na Inglaterra e em Gales.",
+"id": 354
+},
+{
+"c": 6,
+"q": "According to the handbook, what is the age range for jury service?",
+"o": [
+"18 to 70",
+"16 to 65",
+"21 to 80",
+"18 to 60"
+],
+"a": [
+0
+],
+"e": "No livro, 18 a 70.",
+"id": 355
+},
+{
+"c": 6,
+"q": "What happens if you do not pay enough National Insurance contributions?",
+"o": [
+"You will not receive a full state pension",
+"You will lose your right to vote",
+"You must leave the UK",
+"You cannot open a bank account"
+],
+"a": [
+0
+],
+"e": "Sem contribuições suficientes de National Insurance, você perde os benefícios CONTRIBUTIVOS: Jobseeker's Allowance e a state retirement pension completa. Tax credits não dependem de contribuição (dependem da renda). Macete: J-P = sem contribuição, sem JOB e sem PENSÃO.",
+"id": 356
+},
+{
+"c": 6,
+"q": "Until what age is a full driving licence valid, before it must be renewed every three years?",
+"o": [
+"70",
+"65",
+"60",
+"75"
+],
+"a": [
+0
+],
+"e": "Depois dos 70, renova a cada 3 anos.",
+"id": 357
+},
+{
+"c": 6,
+"q": "In Northern Ireland, what must newly qualified drivers display for a year after passing their test?",
+"o": [
+"An 'R' plate",
+"An 'L' plate",
+"A 'P' plate",
+"A green flag"
+],
+"a": [
+0
+],
+"e": "R = restricted.",
+"id": 358
+},
+{
+"c": 6,
+"q": "Which TWO are ways to help others in your community mentioned in the handbook?",
+"o": [
+"Donating blood",
+"Joining the NHS Organ Donor Register",
+"Paying more tax than required",
+"Joining the armed forces"
+],
+"a": [
+0,
+1
+],
+"e": "Doe sangue, doe órgãos, doe tempo.",
+"id": 359
+},
+{
+"c": 6,
+"q": "What are school governors?",
+"o": [
+"People from the local community who help run schools",
+"Head teachers",
+"Government inspectors",
+"Members of the House of Lords"
+],
+"a": [
+0
+],
+"e": "Na Escócia: school boards.",
+"id": 360
+},
+{
+"c": 6,
+"q": "Who leads the government's work on the economy, as one of the most important Cabinet ministers?",
+"o": [
+"The Chancellor of the Exchequer",
+"The Home Secretary",
+"The Speaker",
+"The Foreign Secretary"
+],
+"a": [
+0
+],
+"e": "Exchequer = cofre.",
+"id": 361
+},
+{
+"c": 6,
+"q": "Which of the following charity organisations treats sick animals?",
+"o": [
+"PDSA",
+"Samaritans",
+"UNICEF UK",
+"Marie Curie"
+],
+"a": [
+0
+],
+"e": "PDSA = People's Dispensary for Sick Animals. Samaritans: apoio emocional; Marie Curie: doentes terminais; UNICEF: crianças.",
+"id": 362
+},
+{
+"c": 4,
+"q": "When did English become the preferred language of the royal court and Parliament?",
+"o": [
+"By 1400",
+"In 1120",
+"In 1500",
+"In 1620"
+],
+"a": [
+0
+],
+"e": "Por volta de 1400 os documentos oficiais já eram escritos em inglês. Macete: 1400, o inglês entra na corte.",
+"id": 363
+},
+{
+"c": 6,
+"q": "When the European Economic Community (EEC) was established in 1957, how many nations were involved?",
+"o": [
+"Six",
+"Twelve",
+"Twenty-one",
+"Fifty"
+],
+"a": [
+0
+],
+"e": "Treaty of Rome, 1957: Alemanha Ocidental, França, Itália, Bélgica, Holanda e Luxemburgo. O UK entrou em 1973. Macete: Roma tem 7 colinas, a CEE nasceu com 6.",
+"id": 364
+},
+{
+"c": 6,
+"q": "In which year did the UK join the European Economic Community?",
+"o": [
+"1973",
+"1957",
+"1945",
+"1992"
+],
+"a": [
+0
+],
+"e": "A CEE nasceu em 1957 com 6 países; o UK entrou em 1973.",
+"id": 365
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'The old pocket and rotten boroughs were abolished by the Reform Act of 1832.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Pocket = no bolso de um dono de terras; rotten = quase sem eleitores. O Reform Act de 1832 acabou com os dois.",
+"id": 366
+},
+{
+"c": 3,
+"q": "Is the following statement TRUE or FALSE? 'Northern Ireland and Wales have their own banknotes, which are valid everywhere in the UK.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "Pegadinha! São Escócia e Irlanda do Norte. Gales não tem notas próprias.",
+"id": 367
+},
+{
+"c": 3,
+"q": "Which TWO parts of the UK have their own banknotes?",
+"o": [
+"Scotland",
+"Northern Ireland",
+"Wales",
+"England only"
+],
+"a": [
+0,
+1
+],
+"e": "Válidas em todo o UK, mas as lojas não são obrigadas a aceitar.",
+"id": 368
+},
+{
+"c": 3,
+"q": "Is the following statement TRUE or FALSE? 'Shops and businesses must accept Scottish and Northern Irish banknotes.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "As notas são válidas em todo o UK, mas ninguém é obrigado a aceitá-las.",
+"id": 369
+},
+{
+"c": 3,
+"q": "How many pence are there in a pound?",
+"o": [
+"100",
+"10",
+"1,000",
+"50"
+],
+"a": [
+0
+],
+"e": "Notas de £5, £10, £20 e £50.",
+"id": 370
+},
+{
+"c": 3,
+"q": "Which language is spoken in parts of Scotland as well as English?",
+"o": [
+"Gaelic",
+"Welsh",
+"Ulster Scots",
+"Cornish"
+],
+"a": [
+0
+],
+"e": "Galês em Gales; Irish Gaelic e Ulster Scots na Irlanda do Norte.",
+"id": 371
+},
+{
+"c": 4,
+"q": "Who became British Prime Minister in May 2010?",
+"o": [
+"David Cameron",
+"John Major",
+"Tony Blair",
+"Theresa May"
+],
+"a": [
+0
+],
+"e": "Coalizão com C: Cameron (Conservative) + Clegg (Liberal Democrats).",
+"id": 372
+},
+{
+"c": 4,
+"q": "Which TWO parties formed the coalition government in 2010?",
+"o": [
+"The Conservatives",
+"The Liberal Democrats",
+"The Labour Party",
+"The Scottish National Party"
+],
+"a": [
+0,
+1
+],
+"e": "Cameron e Clegg.",
+"id": 373
+},
+{
+"c": 4,
+"q": "Which Prime Minister came between Tony Blair and David Cameron?",
+"o": [
+"Gordon Brown",
+"John Major",
+"Margaret Thatcher",
+"Clement Attlee"
+],
+"a": [
+0
+],
+"e": "Ordem: Thatcher (1979) → Major (1990) → Blair (1997) → Brown (2007) → Cameron (2010, coalizão). Macete: Blair → Brown → Cameron, B-B-C, como a BBC.",
+"id": 374
+},
+{
+"c": 6,
+"q": "Which Scottish court handles the most serious civil cases?",
+"o": [
+"The Court of Session",
+"The High Court",
+"The Coroners' Court",
+"The Magistrates' Court"
+],
+"a": [
+0
+],
+"e": "Court of Session, em Edimburgo. Na Escócia, High (of Justiciary) é crime e Session é civil.",
+"id": 375
+},
+{
+"c": 6,
+"q": "In England, Wales and Northern Ireland, which court deals with more serious civil cases, such as large compensation claims?",
+"o": [
+"The High Court",
+"The Crown Court",
+"The magistrates' court",
+"The Court of Session"
+],
+"a": [
+0
+],
+"e": "Casos civis comuns vão à county court; os graves, à High Court.",
+"id": 376
+},
+{
+"c": 4,
+"q": "In the Middle Ages, many foreigners came to England to work. Which country did the engineers come from?",
+"o": [
+"Germany",
+"France",
+"Italy",
+"Holland"
+],
+"a": [
+0
+],
+"e": "Idade Média: tecelões da França, engenheiros da Alemanha, vidreiros da Itália, construtores de canais da Holanda. Macete: engenharia alemã, moda francesa, vidro de Murano, canais de Amsterdã.",
+"id": 377
+},
+{
+"c": 4,
+"q": "In the Middle Ages, many foreigners came to England to work. Which country did the weavers come from?",
+"o": [
+"France",
+"Germany",
+"Italy",
+"Holland"
+],
+"a": [
+0
+],
+"e": "Idade Média: tecelões da França, engenheiros da Alemanha, vidreiros da Itália, construtores de canais da Holanda. Macete: engenharia alemã, moda francesa, vidro de Murano, canais de Amsterdã.",
+"id": 378
+},
+{
+"c": 4,
+"q": "In the Middle Ages, many foreigners came to England to work. Which country did the glass manufacturers come from?",
+"o": [
+"Italy",
+"Germany",
+"France",
+"Holland"
+],
+"a": [
+0
+],
+"e": "Idade Média: tecelões da França, engenheiros da Alemanha, vidreiros da Itália, construtores de canais da Holanda. Macete: engenharia alemã, moda francesa, vidro de Murano, canais de Amsterdã.",
+"id": 379
+},
+{
+"c": 4,
+"q": "In the Middle Ages, many foreigners came to England to work. Which country did the canal builders come from?",
+"o": [
+"Holland",
+"Germany",
+"France",
+"Italy"
+],
+"a": [
+0
+],
+"e": "Idade Média: tecelões da França, engenheiros da Alemanha, vidreiros da Itália, construtores de canais da Holanda. Macete: engenharia alemã, moda francesa, vidro de Murano, canais de Amsterdã.",
+"id": 380
+},
+{
+"c": 6,
+"q": "When was the Treaty of Rome signed?",
+"o": [
+"25 March 1957",
+"1 April 1958",
+"11 November 1918",
+"2 September 1945"
+],
+"a": [
+0
+],
+"e": "Seis países fundaram a CEE. 11/11/1918 é o fim da Primeira Guerra; 2/9/1945, o fim da Segunda.",
+"id": 381
+},
+{
+"c": 6,
+"q": "A person who has not paid enough National Insurance contributions will not be able to receive which TWO contributory benefits?",
+"o": [
+"Jobseeker's Allowance",
+"A full state retirement pension",
+"Employment tax credits",
+"Local charity support"
+],
+"a": [
+0,
+1
+],
+"e": "Sem contribuições suficientes de National Insurance, você perde os benefícios CONTRIBUTIVOS: Jobseeker's Allowance e a state retirement pension completa. Tax credits não dependem de contribuição (dependem da renda). Macete: J-P = sem contribuição, sem JOB e sem PENSÃO.",
+"id": 382
+},
+{
+"c": 6,
+"q": "Which court in Northern Ireland handles serious criminal offences?",
+"o": [
+"The Crown Court",
+"The High Court",
+"Youth Courts",
+"The Justice of the Peace Court"
+],
+"a": [
+0
+],
+"e": "Na Inglaterra, Gales e Irlanda do Norte, crime grave vai à Crown Court, com juiz e júri. A High Court é para casos CÍVEIS graves (indenizações grandes). Macete: Crown = Crime com júri; High Court = valores altos (cível). Na Escócia: Sheriff Court ou High Court of Justiciary.",
+"id": 383
+},
+{
+"c": 6,
+"q": "How many local authorities are there in London?",
+"o": [
+"33",
+"26",
+"46",
+"50"
+],
+"a": [
+0
+],
+"e": "Londres tem 33 autoridades locais, coordenadas pela Greater London Authority e pelo Mayor of London. Macete: 33, a idade de Cristo, para a capital.",
+"id": 384
+},
+{
+"c": 6,
+"q": "What is the Council of Europe's main function?",
+"o": [
+"To protect and promote human rights",
+"To defend the economic interests of Europe",
+"To provide international disaster relief",
+"To make laws for its member states"
+],
+"a": [
+0
+],
+"e": "Council of Europe = DIREITOS HUMANOS (Convenção Europeia de Direitos Humanos). Não faz leis e não é a União Europeia. Economia é a UE. Macete: “Council cuida de gente, a UE cuida de dinheiro”.",
+"id": 385
+},
+{
+"c": 6,
+"q": "Which party forms the official Opposition?",
+"o": [
+"The second-largest party in the House of Commons",
+"The largest party in the House of Commons",
+"The second-largest party in the House of Lords",
+"The largest party in the House of Lords"
+],
+"a": [
+0
+],
+"e": "A Opposition é o 2º maior partido da House of COMMONS (nunca dos Lords). O maior partido forma o governo. Macete: Lords não contam para governo nem oposição.",
+"id": 386
+},
+{
+"c": 4,
+"q": "When was the Northern Ireland Parliament first established?",
+"o": [
+"1922",
+"1910",
+"1940",
+"1951"
+],
+"a": [
+0
+],
+"e": "Criado em 1922, quando a Irlanda foi dividida; abolido em 1972, logo depois do início dos Troubles (1969). Macete: ’22 nasce, ’72 morre: 50 anos.” Depois, Good Friday Agreement em 1998 e Assembleia em 1999.",
+"id": 387
+},
+{
+"c": 4,
+"q": "When was the Northern Ireland Parliament abolished?",
+"o": [
+"1972",
+"1922",
+"1998",
+"1969"
+],
+"a": [
+0
+],
+"e": "Abolido em 1972, pouco depois do início dos Troubles em 1969. Macete: ’22 nasce, ’72 morre.”",
+"id": 388
+},
+{
+"c": 5,
+"q": "Who wrote the murder mystery play 'The Mousetrap'?",
+"o": [
+"Agatha Christie",
+"Alan Bennett",
+"Howard Barker",
+"Jim Allen"
+],
+"a": [
+0
+],
+"e": "Dame Agatha Christie. A peça está em cartaz no West End desde 1952, a temporada mais longa da história. Macete: Mousetrap = ratoeira, e AGATHA → “a GATA” pega o rato.",
+"id": 389
+},
+{
+"c": 2,
+"q": "Where is the city of Bradford located?",
+"o": [
+"In England",
+"In Wales",
+"In Scotland",
+"In Northern Ireland"
+],
+"a": [
+0
+],
+"e": "Bradford fica na Inglaterra. Truque: decore as cidades de Escócia, Gales e Irlanda do Norte; o que sobrar é Inglaterra. Escócia: Edinburgh, Glasgow, Aberdeen, Dundee, Inverness, Perth, Stirling. Gales: Cardiff, Swansea, Newport, Bangor, St Davids, St Asaph. Irlanda do Norte: Belfast, Derry/Londonderry, Lisburn, Newry, Armagh.",
+"id": 390
+},
+{
+"c": 2,
+"q": "Where is the city of Leeds located?",
+"o": [
+"In England",
+"In Wales",
+"In Scotland",
+"In Northern Ireland"
+],
+"a": [
+0
+],
+"e": "Leeds fica na Inglaterra. Truque: decore as cidades de Escócia, Gales e Irlanda do Norte; o que sobrar é Inglaterra. Escócia: Edinburgh, Glasgow, Aberdeen, Dundee, Inverness, Perth, Stirling. Gales: Cardiff, Swansea, Newport, Bangor, St Davids, St Asaph. Irlanda do Norte: Belfast, Derry/Londonderry, Lisburn, Newry, Armagh.",
+"id": 391
+},
+{
+"c": 2,
+"q": "Where is the city of Sheffield located?",
+"o": [
+"In England",
+"In Wales",
+"In Scotland",
+"In Northern Ireland"
+],
+"a": [
+0
+],
+"e": "Sheffield fica na Inglaterra. Truque: decore as cidades de Escócia, Gales e Irlanda do Norte; o que sobrar é Inglaterra. Escócia: Edinburgh, Glasgow, Aberdeen, Dundee, Inverness, Perth, Stirling. Gales: Cardiff, Swansea, Newport, Bangor, St Davids, St Asaph. Irlanda do Norte: Belfast, Derry/Londonderry, Lisburn, Newry, Armagh.",
+"id": 392
+},
+{
+"c": 2,
+"q": "Where is the city of Swansea located?",
+"o": [
+"In Wales",
+"In England",
+"In Scotland",
+"In Northern Ireland"
+],
+"a": [
+0
+],
+"e": "Swansea fica em Gales. Truque: decore as cidades de Escócia, Gales e Irlanda do Norte; o que sobrar é Inglaterra. Escócia: Edinburgh, Glasgow, Aberdeen, Dundee, Inverness, Perth, Stirling. Gales: Cardiff, Swansea, Newport, Bangor, St Davids, St Asaph. Irlanda do Norte: Belfast, Derry/Londonderry, Lisburn, Newry, Armagh.",
+"id": 393
+},
+{
+"c": 2,
+"q": "Where is the city of Armagh located?",
+"o": [
+"In Northern Ireland",
+"In England",
+"In Scotland",
+"In Wales"
+],
+"a": [
+0
+],
+"e": "Armagh fica na Irlanda do Norte. Truque: decore as cidades de Escócia, Gales e Irlanda do Norte; o que sobrar é Inglaterra. Escócia: Edinburgh, Glasgow, Aberdeen, Dundee, Inverness, Perth, Stirling. Gales: Cardiff, Swansea, Newport, Bangor, St Davids, St Asaph. Irlanda do Norte: Belfast, Derry/Londonderry, Lisburn, Newry, Armagh.",
+"id": 394
+},
+{
+"c": 4,
+"q": "When did Emmeline Pankhurst set up the Women's Franchise League, which fought for married women's right to vote in local elections?",
+"o": [
+"1889",
+"1879",
+"1892",
+"1897"
+],
+"a": [
+0
+],
+"e": "Emmeline Pankhurst (nascida em Manchester, 1858): Women's Franchise League em 1889; WSPU (as suffragettes) em 1903. Mulheres acima de 30 votam em 1918; aos 21, igual aos homens, em 1928, ano em que ela morreu. Macete: 1889 = 100 anos depois da Revolução Francesa (1789), luta por direitos.",
+"id": 395
+},
+{
+"c": 4,
+"q": "When did women over 21 get the right to vote on the same terms as men?",
+"o": [
+"1928",
+"1918",
+"1903",
+"1889"
+],
+"a": [
+0
+],
+"e": "Emmeline Pankhurst (nascida em Manchester, 1858): Women's Franchise League em 1889; WSPU (as suffragettes) em 1903. Mulheres acima de 30 votam em 1918; aos 21, igual aos homens, em 1928, ano em que ela morreu. Macete: 1889 = 100 anos depois da Revolução Francesa (1789), luta por direitos.",
+"id": 396
+},
+{
+"c": 2,
+"q": "What was the population of the UK in 1998?",
+"o": [
+"57 million",
+"52 million",
+"60 million",
+"70 million"
+],
+"a": [
+0
+],
+"e": "Tabela do livro: 1600 → pouco mais de 4 milhões; 1700 → 5 mi; 1801 → 8 mi; 1851 → 20 mi; 1901 → 40 mi; 1951 → 50 mi; 1998 → 57 mi; 2005 → pouco menos de 60 mi; 2010 → pouco mais de 62 mi. Macete: a cada 50 anos, 1851 → 1901 → 1951 = 20 → 40 → 50 (dobra, depois só +10). No fim, 1998 → 2005 → 2010 = 57 → quase 60 → 62.",
+"id": 397
+},
+{
+"c": 2,
+"q": "What was the population of the UK in 1901?",
+"o": [
+"40 million",
+"20 million",
+"50 million",
+"57 million"
+],
+"a": [
+0
+],
+"e": "Tabela do livro: 1600 → pouco mais de 4 milhões; 1700 → 5 mi; 1801 → 8 mi; 1851 → 20 mi; 1901 → 40 mi; 1951 → 50 mi; 1998 → 57 mi; 2005 → pouco menos de 60 mi; 2010 → pouco mais de 62 mi. Macete: a cada 50 anos, 1851 → 1901 → 1951 = 20 → 40 → 50 (dobra, depois só +10). No fim, 1998 → 2005 → 2010 = 57 → quase 60 → 62.",
+"id": 398
+},
+{
+"c": 2,
+"q": "What was the population of the UK in 1851?",
+"o": [
+"20 million",
+"8 million",
+"40 million",
+"5 million"
+],
+"a": [
+0
+],
+"e": "Tabela do livro: 1600 → pouco mais de 4 milhões; 1700 → 5 mi; 1801 → 8 mi; 1851 → 20 mi; 1901 → 40 mi; 1951 → 50 mi; 1998 → 57 mi; 2005 → pouco menos de 60 mi; 2010 → pouco mais de 62 mi. Macete: a cada 50 anos, 1851 → 1901 → 1951 = 20 → 40 → 50 (dobra, depois só +10). No fim, 1998 → 2005 → 2010 = 57 → quase 60 → 62.",
+"id": 399
+},
+{
+"c": 2,
+"q": "What was the population of the UK in 1951?",
+"o": [
+"50 million",
+"40 million",
+"57 million",
+"62 million"
+],
+"a": [
+0
+],
+"e": "Tabela do livro: 1600 → pouco mais de 4 milhões; 1700 → 5 mi; 1801 → 8 mi; 1851 → 20 mi; 1901 → 40 mi; 1951 → 50 mi; 1998 → 57 mi; 2005 → pouco menos de 60 mi; 2010 → pouco mais de 62 mi. Macete: a cada 50 anos, 1851 → 1901 → 1951 = 20 → 40 → 50 (dobra, depois só +10). No fim, 1998 → 2005 → 2010 = 57 → quase 60 → 62.",
+"id": 400
+},
+{
+"c": 2,
+"q": "What was the population of the UK in 2010?",
+"o": [
+"Just over 62 million",
+"Just under 60 million",
+"57 million",
+"Just over 70 million"
+],
+"a": [
+0
+],
+"e": "Tabela do livro: 1600 → pouco mais de 4 milhões; 1700 → 5 mi; 1801 → 8 mi; 1851 → 20 mi; 1901 → 40 mi; 1951 → 50 mi; 1998 → 57 mi; 2005 → pouco menos de 60 mi; 2010 → pouco mais de 62 mi. Macete: a cada 50 anos, 1851 → 1901 → 1951 = 20 → 40 → 50 (dobra, depois só +10). No fim, 1998 → 2005 → 2010 = 57 → quase 60 → 62.",
+"id": 401
+},
+{
+"c": 2,
+"q": "How often has a census been carried out in the UK since 1801?",
+"o": [
+"Every 10 years",
+"Every 5 years",
+"Every 20 years",
+"Every year"
+],
+"a": [
+0
+],
+"e": "Censo a cada 10 anos desde 1801, com uma única exceção: 1941, durante a Segunda Guerra. É obrigatório responder, e as fichas pessoais só são abertas ao público depois de 100 anos.",
+"id": 402
+},
+{
+"c": 2,
+"q": "In which year was there no census in the UK, because of the Second World War?",
+"o": [
+"1941",
+"1801",
+"1951",
+"1911"
+],
+"a": [
+0
+],
+"e": "Censo a cada 10 anos desde 1801, com uma única exceção: 1941, durante a Segunda Guerra. É obrigatório responder, e as fichas pessoais só são abertas ao público depois de 100 anos.",
+"id": 403
+},
+{
+"c": 2,
+"q": "After how many years are individual census forms made public?",
+"o": [
+"100 years",
+"50 years",
+"30 years",
+"10 years"
+],
+"a": [
+0
+],
+"e": "Censo a cada 10 anos desde 1801, com uma única exceção: 1941, durante a Segunda Guerra. É obrigatório responder, e as fichas pessoais só são abertas ao público depois de 100 anos.",
+"id": 404
+},
+{
+"c": 2,
+"q": "Is the following statement TRUE or FALSE? 'Everyone in the UK must, by law, complete a census form.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+0
+],
+"e": "Censo a cada 10 anos desde 1801, com uma única exceção: 1941, durante a Segunda Guerra. É obrigatório responder, e as fichas pessoais só são abertas ao público depois de 100 anos.",
+"id": 405
+},
+{
+"c": 5,
+"q": "Who was the British actor best known for his roles in many Shakespeare plays?",
+"o": [
+"Laurence Olivier",
+"Arthur Brough",
+"Bob Hope",
+"John Gregson"
+],
+"a": [
+0
+],
+"e": "Sir Laurence Olivier (depois Lord Olivier), famoso pelos papéis em peças de Shakespeare. Os Laurence Olivier Awards, prêmios anuais de teatro em Londres, têm o nome dele. Macete: OLIVIER → OLIVEIRA, a árvore clássica do teatro, onde Shakespeare se senta.",
+"id": 406
+},
+{
+"c": 5,
+"q": "The Laurence Olivier Awards are given for what?",
+"o": [
+"Theatre",
+"Film",
+"Music",
+"Literature"
+],
+"a": [
+0
+],
+"e": "Sir Laurence Olivier (depois Lord Olivier), famoso pelos papéis em peças de Shakespeare. Os Laurence Olivier Awards, prêmios anuais de teatro em Londres, têm o nome dele. Macete: OLIVIER → OLIVEIRA, a árvore clássica do teatro, onde Shakespeare se senta.",
+"id": 407
+},
+{
+"c": 6,
+"q": "Which Scottish court handles minor criminal offences?",
+"o": [
+"The Justice of the Peace Court",
+"Youth Courts",
+"The High Court",
+"Coroners' Court"
+],
+"a": [
+0
+],
+"e": "Tribunais da Escócia. CRIME: Justice of the Peace Court (leve) → Sheriff Court (sério) → High Court of Justiciary (gravíssimo, como homicídio). Macete: J → S → J. CÍVEL: a Sheriff Court resolve a maioria (dívidas, danos pessoais, família, contratos, divórcio); só os cíveis mais graves vão à Court of Session, em Edimburgo. Jovens: Children's Hearings. Macete: o SHERIFF é o xerife da cidade, resolve quase tudo do dia a dia; a SESSION é a sessão especial, só para os casos cíveis grandes.",
+"id": 408
+},
+{
+"c": 6,
+"q": "In Scotland, where are the most serious criminal cases, such as murder, heard?",
+"o": [
+"The High Court of Justiciary",
+"The Court of Session",
+"The Justice of the Peace Court",
+"The Crown Court"
+],
+"a": [
+0
+],
+"e": "Tribunais da Escócia. CRIME: Justice of the Peace Court (leve) → Sheriff Court (sério) → High Court of Justiciary (gravíssimo, como homicídio). Macete: J → S → J. CÍVEL: a Sheriff Court resolve a maioria (dívidas, danos pessoais, família, contratos, divórcio); só os cíveis mais graves vão à Court of Session, em Edimburgo. Jovens: Children's Hearings. Macete: o SHERIFF é o xerife da cidade, resolve quase tudo do dia a dia; a SESSION é a sessão especial, só para os casos cíveis grandes.",
+"id": 409
+},
+{
+"c": 6,
+"q": "In Scotland, which court deals with most serious criminal offences, with a sheriff or a sheriff and jury?",
+"o": [
+"The Sheriff Court",
+"The Crown Court",
+"Magistrates' Court",
+"Youth Court"
+],
+"a": [
+0
+],
+"e": "Tribunais da Escócia. CRIME: Justice of the Peace Court (leve) → Sheriff Court (sério) → High Court of Justiciary (gravíssimo, como homicídio). Macete: J → S → J. CÍVEL: a Sheriff Court resolve a maioria (dívidas, danos pessoais, família, contratos, divórcio); só os cíveis mais graves vão à Court of Session, em Edimburgo. Jovens: Children's Hearings. Macete: o SHERIFF é o xerife da cidade, resolve quase tudo do dia a dia; a SESSION é a sessão especial, só para os casos cíveis grandes.",
+"id": 410
+},
+{
+"c": 6,
+"q": "In Scotland, young people accused of an offence are dealt with by which system?",
+"o": [
+"The Children's Hearings system",
+"Youth Courts",
+"The Crown Court",
+"Magistrates' Courts"
+],
+"a": [
+0
+],
+"e": "Tribunais da Escócia. CRIME: Justice of the Peace Court (leve) → Sheriff Court (sério) → High Court of Justiciary (gravíssimo, como homicídio). Macete: J → S → J. CÍVEL: a Sheriff Court resolve a maioria (dívidas, danos pessoais, família, contratos, divórcio); só os cíveis mais graves vão à Court of Session, em Edimburgo. Jovens: Children's Hearings. Macete: o SHERIFF é o xerife da cidade, resolve quase tudo do dia a dia; a SESSION é a sessão especial, só para os casos cíveis grandes.",
+"id": 411
+},
+{
+"c": 4,
+"q": "Between 1853 and 1913, how many British citizens left the UK?",
+"o": [
+"13 million",
+"5 million",
+"2 million",
+"20 million"
+],
+"a": [
+0
+],
+"e": "Até 13 milhões de britânicos emigraram nesse período, no auge do Império. Macete: o período termina em 19-13, e a resposta é 13 milhões. Ao mesmo tempo, muita gente veio para o Reino Unido, como cerca de 120.000 refugiados judeus russos e poloneses entre 1870 e 1914.",
+"id": 412
+},
+{
+"c": 4,
+"q": "What distinguishes the Bronze Age?",
+"o": [
+"People lived in roundhouses and buried their dead in tombs called round barrows",
+"People worked in factories",
+"People developed advanced weapons for wars",
+"People lived very long lives"
+],
+"a": [
+0
+],
+"e": "Idade do Bronze (cerca de 4.000 anos atrás): aprenderam a fazer bronze, viviam em roundhouses (casas redondas) e enterravam os mortos em round barrows (túmulos redondos). Macete: BRONZE = BOLA, tudo redondo. Antes, Idade da Pedra: Stonehenge e Skara Brae. Depois, Idade do Ferro: hill forts e as primeiras moedas.",
+"id": 413
+},
+{
+"c": 4,
+"q": "In the Bronze Age, what were 'round barrows'?",
+"o": [
+"Tombs where the dead were buried",
+"Houses for families",
+"Hill forts",
+"Coins"
+],
+"a": [
+0
+],
+"e": "Idade do Bronze (cerca de 4.000 anos atrás): aprenderam a fazer bronze, viviam em roundhouses (casas redondas) e enterravam os mortos em round barrows (túmulos redondos). Macete: BRONZE = BOLA, tudo redondo. Antes, Idade da Pedra: Stonehenge e Skara Brae. Depois, Idade do Ferro: hill forts e as primeiras moedas.",
+"id": 414
+},
+{
+"c": 5,
+"q": "Who was the first person to sail around the world single-handed, in 1966–67?",
+"o": [
+"Sir Francis Chichester",
+"Sir Steve Redgrave",
+"Mo Farah",
+"Ben Ainslie"
+],
+"a": [
+0
+],
+"e": "Sir Francis Chichester foi o PRIMEIRO a dar a volta ao mundo velejando sozinho (1966–67). Dame Ellen MacArthur foi a mais RÁPIDA (2004). Macete: 1966 teve dois feitos ingleses, Bobby Moore ganha a Copa e Chichester sai para o mar. Redgrave é remo nas Olimpíadas, não volta ao mundo.",
+"id": 415
+},
+{
+"c": 2,
+"q": "Because of post-war immigration, about what percentage of the population has a parent or grandparent born outside the UK?",
+"o": [
+"Almost 10%",
+"Almost 25%",
+"Almost 50%",
+"Almost 65%"
+],
+"a": [
+0
+],
+"e": "Pelo livro oficial, quase 10% da população tem pai, mãe, avô ou avó nascido fora do Reino Unido, por causa da imigração depois de 1945. Macete: 1 em cada 10 pessoas. A pergunta fala em pais OU avós, e mesmo assim é só 1 em 10.",
+"id": 416
+},
+{
+"c": 5,
+"q": "When did the Giant's Causeway begin to form?",
+"o": [
+"About 50 million years ago",
+"About 5 million years ago",
+"About 15 million years ago",
+"About 100 million years ago"
+],
+"a": [
+0
+],
+"e": "Giant's Causeway: na costa nordeste da Irlanda do Norte, colunas de pedra feitas de lava vulcânica, formadas há cerca de 50 milhões de anos. Macete: 50 milhões de anos = o mesmo número da população do Reino Unido em 1951 (50 milhões).",
+"id": 417
+},
+{
+"c": 5,
+"q": "What is the Giant's Causeway made of?",
+"o": [
+"Columns made from volcanic lava",
+"Stones placed by Bronze Age people",
+"Ruins of a Roman wall",
+"Chalk cliffs"
+],
+"a": [
+0
+],
+"e": "Giant's Causeway: na costa nordeste da Irlanda do Norte, colunas de pedra feitas de lava vulcânica, formadas há cerca de 50 milhões de anos. Macete: 50 milhões de anos = o mesmo número da população do Reino Unido em 1951 (50 milhões).",
+"id": 418
+},
+{
+"c": 5,
+"q": "When was the hovercraft invented?",
+"o": [
+"In the 1950s",
+"In the 1910s",
+"In the 1930s",
+"In the 1970s"
+],
+"a": [
+0
+],
+"e": "Sir Christopher Cockerell inventou o hovercraft nos anos 1950. Invenções por década: 1920s TV (Baird) e penicilina (1928, Fleming) → 1930s motor a jato (Whittle) e radar (Watson-Watt) → 1950s hovercraft (Cockerell) → 1960s Concorde, Harrier jump jet e o caixa eletrônico → 1978 primeiro bebê de proveta (IVF) → 1990 World Wide Web → 1996 ovelha Dolly. Macete: HOVERcraft flutua no meio do século, anos 1950.",
+"id": 419
+},
+{
+"c": 4,
+"q": "What were the Middle Ages?",
+"o": [
+"A time of almost constant war",
+"An era of many scientific discoveries",
+"An era when the British Empire reached 400 million people",
+"A time when new political and philosophical ideas were presented"
+],
+"a": [
+0
+],
+"e": "Idade Média (1066–1485) = época de guerra quase constante (warfare = guerra): Cruzadas, Guerra dos Cem Anos (Agincourt, 1415), Bannockburn (1314), Guerra das Rosas. Pegadinhas: ideias políticas e descobertas científicas = Enlightenment (século XVIII); 400 milhões de pessoas = Império Britânico na era vitoriana. Macete: MIDDLE Ages = sempre no MEIO de uma guerra.",
+"id": 420
+},
+{
+"c": 6,
+"q": "Which of the following is NOT a function of the House of Lords?",
+"o": [
+"Abolishing existing laws",
+"Checking laws passed by the House of Commons",
+"Proposing new laws",
+"Suggesting changes to laws"
+],
+"a": [
+0
+],
+"e": "A House of Lords REVISA: confere as leis aprovadas pela Commons, sugere mudanças e pode propor leis novas. Mas não pode abolir leis sozinha, e a Commons pode passar por cima dela. Macete: os Lordes dão conselho, mas não mandam.",
+"id": 421
+},
+{
+"c": 4,
+"q": "Is the following statement TRUE or FALSE? 'Catherine Parr, Henry VIII's sixth wife, was Anne Boleyn's cousin.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "As 6 esposas de Henry VIII, em ordem: 1 Catherine of Aragon (espanhola, mãe de Mary I; divorciada) → 2 Anne Boleyn (mãe de Elizabeth I; executada) → 3 Jane Seymour (mãe de Edward VI; morreu logo após o parto) → 4 Anne of Cleves (princesa alemã, casamento POLÍTICO; divorciada logo depois) → 5 Catherine Howard (prima de Anne Boleyn; executada) → 6 Catherine Parr (viúva; sobreviveu a Henry). Macete: “divorciada, decapitada, morreu, divorciada, decapitada, sobreviveu”. As duas decapitadas (2 e 5) eram primas.",
+"id": 422
+},
+{
+"c": 4,
+"q": "Which of Henry VIII's wives was a cousin of Anne Boleyn?",
+"o": [
+"Catherine Howard",
+"Catherine Parr",
+"Jane Seymour",
+"Anne of Cleves"
+],
+"a": [
+0
+],
+"e": "As 6 esposas de Henry VIII, em ordem: 1 Catherine of Aragon (espanhola, mãe de Mary I; divorciada) → 2 Anne Boleyn (mãe de Elizabeth I; executada) → 3 Jane Seymour (mãe de Edward VI; morreu logo após o parto) → 4 Anne of Cleves (princesa alemã, casamento POLÍTICO; divorciada logo depois) → 5 Catherine Howard (prima de Anne Boleyn; executada) → 6 Catherine Parr (viúva; sobreviveu a Henry). Macete: “divorciada, decapitada, morreu, divorciada, decapitada, sobreviveu”. As duas decapitadas (2 e 5) eram primas.",
+"id": 423
+},
+{
+"c": 4,
+"q": "Which wife of Henry VIII gave birth to his son Edward and died shortly afterwards?",
+"o": [
+"Jane Seymour",
+"Anne Boleyn",
+"Catherine of Aragon",
+"Catherine Parr"
+],
+"a": [
+0
+],
+"e": "As 6 esposas de Henry VIII, em ordem: 1 Catherine of Aragon (espanhola, mãe de Mary I; divorciada) → 2 Anne Boleyn (mãe de Elizabeth I; executada) → 3 Jane Seymour (mãe de Edward VI; morreu logo após o parto) → 4 Anne of Cleves (princesa alemã, casamento POLÍTICO; divorciada logo depois) → 5 Catherine Howard (prima de Anne Boleyn; executada) → 6 Catherine Parr (viúva; sobreviveu a Henry). Macete: “divorciada, decapitada, morreu, divorciada, decapitada, sobreviveu”. As duas decapitadas (2 e 5) eram primas.",
+"id": 424
+},
+{
+"c": 4,
+"q": "Which wife of Henry VIII was a German princess?",
+"o": [
+"Anne of Cleves",
+"Catherine Howard",
+"Jane Seymour",
+"Catherine of Aragon"
+],
+"a": [
+0
+],
+"e": "As 6 esposas de Henry VIII, em ordem: 1 Catherine of Aragon (espanhola, mãe de Mary I; divorciada) → 2 Anne Boleyn (mãe de Elizabeth I; executada) → 3 Jane Seymour (mãe de Edward VI; morreu logo após o parto) → 4 Anne of Cleves (princesa alemã, casamento POLÍTICO; divorciada logo depois) → 5 Catherine Howard (prima de Anne Boleyn; executada) → 6 Catherine Parr (viúva; sobreviveu a Henry). Macete: “divorciada, decapitada, morreu, divorciada, decapitada, sobreviveu”. As duas decapitadas (2 e 5) eram primas.",
+"id": 425
+},
+{
+"c": 4,
+"q": "Which wife of Henry VIII outlived him?",
+"o": [
+"Catherine Parr",
+"Catherine Howard",
+"Anne Boleyn",
+"Jane Seymour"
+],
+"a": [
+0
+],
+"e": "As 6 esposas de Henry VIII, em ordem: 1 Catherine of Aragon (espanhola, mãe de Mary I; divorciada) → 2 Anne Boleyn (mãe de Elizabeth I; executada) → 3 Jane Seymour (mãe de Edward VI; morreu logo após o parto) → 4 Anne of Cleves (princesa alemã, casamento POLÍTICO; divorciada logo depois) → 5 Catherine Howard (prima de Anne Boleyn; executada) → 6 Catherine Parr (viúva; sobreviveu a Henry). Macete: “divorciada, decapitada, morreu, divorciada, decapitada, sobreviveu”. As duas decapitadas (2 e 5) eram primas.",
+"id": 426
+},
+{
+"c": 4,
+"q": "Which Prime Minister nationalised major industries, such as coal, after the Second World War?",
+"o": [
+"Clement Attlee",
+"Winston Churchill",
+"Stanley Baldwin",
+"Anthony Eden"
+],
+"a": [
+0
+],
+"e": "Clement Attlee (Partido Trabalhista, Primeiro-Ministro de 1945 a 1951): estatizou grandes indústrias e serviços, como carvão, ferrovias, gás, água e eletricidade; criou o welfare state, com o NHS em 1948 (Aneurin Bevan, ministro da saúde), seguindo o Beveridge Report (1942); e deu independência à Índia (1947). Macete: ATTLEE → ATÉ o carvão virou do Estado. Churchill ganhou a guerra; Attlee construiu o pós-guerra.",
+"id": 427
+},
+{
+"c": 6,
+"q": "What are members of the House of Lords called?",
+"o": [
+"Peers",
+"Nobles",
+"Ministers",
+"Bishops"
+],
+"a": [
+0
+],
+"e": "Os membros da House of Lords se chamam PEERS e não são eleitos. Há três tipos: life peers (nomeados para a vida toda, desde 1958, indicados pelo Primeiro-Ministro), hereditary peers (herdaram o título) e bispos da Church of England. Pegadinha: alguns são bispos, mas o nome de todos é peers. Macete: PEERS = PARES, os “pares do reino”.",
+"id": 428
+},
+{
+"c": 6,
+"q": "Since 1958, the Prime Minister has been able to nominate which members of the House of Lords?",
+"o": [
+"Life peers",
+"Hereditary peers",
+"MPs",
+"Bishops of the Church of Scotland"
+],
+"a": [
+0
+],
+"e": "Os membros da House of Lords se chamam PEERS e não são eleitos. Há três tipos: life peers (nomeados para a vida toda, desde 1958, indicados pelo Primeiro-Ministro), hereditary peers (herdaram o título) e bispos da Church of England. Pegadinha: alguns são bispos, mas o nome de todos é peers. Macete: PEERS = PARES, os “pares do reino”.",
+"id": 429
+},
+{
+"c": 4,
+"q": "Where is the statue of Boudicca, queen of the Iceni, who fought against the Romans?",
+"o": [
+"On Westminster Bridge",
+"In Parliament Square",
+"At the Scottish National Portrait Gallery",
+"At the harbour in Ilfracombe"
+],
+"a": [
+0
+],
+"e": "Boudicca, rainha dos Iceni (no leste da atual Inglaterra), lutou contra os romanos. A estátua dela fica na Westminster Bridge, em Londres, perto das Houses of Parliament. Macete: B de Boudicca, B de Bridge. Romanos: Júlio César tentou em 55 a.C. e falhou; o imperador Cláudio invadiu em 43 d.C.; ficaram cerca de 400 anos e saíram em 410.",
+"id": 430
+},
+{
+"c": 6,
+"q": "In Scotland, which court deals with most civil cases, such as debt, personal injury, family matters, contracts and divorce?",
+"o": [
+"The Sheriff Court",
+"The Court of Session",
+"The Justice of the Peace Court",
+"The Magistrates' Court"
+],
+"a": [
+0
+],
+"e": "Tribunais da Escócia. CRIME: Justice of the Peace Court (leve) → Sheriff Court (sério) → High Court of Justiciary (gravíssimo, como homicídio). Macete: J → S → J. CÍVEL: a Sheriff Court resolve a maioria (dívidas, danos pessoais, família, contratos, divórcio); só os cíveis mais graves vão à Court of Session, em Edimburgo. Jovens: Children's Hearings. Macete: o SHERIFF é o xerife da cidade, resolve quase tudo do dia a dia; a SESSION é a sessão especial, só para os casos cíveis grandes.",
+"id": 431
+},
+{
+"c": 6,
+"q": "Where can you find the contact details of your MP?",
+"o": [
+"In The Phone Book and Yellow Pages",
+"Only at Buckingham Palace",
+"Only at a police station",
+"On your passport"
+],
+"a": [
+0
+],
+"e": "Para falar com seus representantes eleitos (MP, MSP, AM, MLA, MEP): os contatos estão na biblioteca local, na internet, e na The Phone Book (BT) e nas Yellow Pages. Dá para escrever ao MP na House of Commons, telefonar, ou ir às 'surgeries', atendimentos que muitos MPs fazem na própria região. O Rei não está na lista porque não é representante eleito. Macete: a lista telefônica traz quem você ELEGE; o Rei ninguém elege.",
+"id": 432
+},
+{
+"c": 6,
+"q": "What is a 'surgery' held by an MP?",
+"o": [
+"A local meeting where people can talk to their MP",
+"A hospital appointment",
+"A debate in the House of Lords",
+"A court hearing"
+],
+"a": [
+0
+],
+"e": "Para falar com seus representantes eleitos (MP, MSP, AM, MLA, MEP): os contatos estão na biblioteca local, na internet, e na The Phone Book (BT) e nas Yellow Pages. Dá para escrever ao MP na House of Commons, telefonar, ou ir às 'surgeries', atendimentos que muitos MPs fazem na própria região. O Rei não está na lista porque não é representante eleito. Macete: a lista telefônica traz quem você ELEGE; o Rei ninguém elege.",
+"id": 433
+},
+{
+"c": 6,
+"q": "Whose contact details are NOT listed in The Phone Book or Yellow Pages as an elected representative?",
+"o": [
+"The King",
+"MPs",
+"MSPs",
+"MEPs"
+],
+"a": [
+0
+],
+"e": "Para falar com seus representantes eleitos (MP, MSP, AM, MLA, MEP): os contatos estão na biblioteca local, na internet, e na The Phone Book (BT) e nas Yellow Pages. Dá para escrever ao MP na House of Commons, telefonar, ou ir às 'surgeries', atendimentos que muitos MPs fazem na própria região. O Rei não está na lista porque não é representante eleito. Macete: a lista telefônica traz quem você ELEGE; o Rei ninguém elege.",
+"id": 434
+},
+{
+"c": 6,
+"q": "When were Forced Marriage Protection Orders introduced in England, Wales and Northern Ireland?",
+"o": [
+"2008",
+"1995",
+"2011",
+"2018"
+],
+"a": [
+0
+],
+"e": "Forced Marriage Protection Orders: Inglaterra, Gales e Irlanda do Norte em 2008; Escócia em novembro de 2011. A ordem judicial protege quem está sendo forçado a casar ou quem já está num casamento forçado. Casamento forçado é crime, diferente de casamento arranjado (em que os dois aceitam). Macete: o 8 de 2008 parece duas alianças entrelaçadas. Pegadinha: 2011 é a data da Escócia, que sempre vem separada.",
+"id": 435
+},
+{
+"c": 6,
+"q": "When were Forced Marriage Protection Orders introduced in Scotland?",
+"o": [
+"2011",
+"2008",
+"1998",
+"2014"
+],
+"a": [
+0
+],
+"e": "Forced Marriage Protection Orders: Inglaterra, Gales e Irlanda do Norte em 2008; Escócia em novembro de 2011. A ordem judicial protege quem está sendo forçado a casar ou quem já está num casamento forçado. Casamento forçado é crime, diferente de casamento arranjado (em que os dois aceitam). Macete: o 8 de 2008 parece duas alianças entrelaçadas. Pegadinha: 2011 é a data da Escócia, que sempre vem separada.",
+"id": 436
+},
+{
+"c": 6,
+"q": "Justices of the Peace (JPs) and magistrates are members of what?",
+"o": [
+"The local community",
+"The House of Commons",
+"The House of Lords",
+"The Shadow Cabinet"
+],
+"a": [
+0
+],
+"e": "Magistrates e Justices of the Peace (JPs) são membros da comunidade local. Na Inglaterra, em Gales e na Escócia, em geral trabalham sem receber salário e não precisam de formação em Direito (recebem treinamento). Na Irlanda do Norte é diferente: os casos são julgados por um District Judge, que é formado em Direito e pago. Macete: o juiz de paz é o VIZINHO VOLUNTÁRIO.",
+"id": 437
+},
+{
+"c": 6,
+"q": "Which TWO statements about magistrates in England and Wales are correct?",
+"o": [
+"They usually work unpaid",
+"They do not need legal qualifications",
+"They are always paid judges",
+"They must be MPs"
+],
+"a": [
+0,
+1
+],
+"e": "Magistrates e Justices of the Peace (JPs) são membros da comunidade local. Na Inglaterra, em Gales e na Escócia, em geral trabalham sem receber salário e não precisam de formação em Direito (recebem treinamento). Na Irlanda do Norte é diferente: os casos são julgados por um District Judge, que é formado em Direito e pago. Macete: o juiz de paz é o VIZINHO VOLUNTÁRIO.",
+"id": 438
+},
+{
+"c": 4,
+"q": "For how long was England a republic after the execution of Charles I?",
+"o": [
+"11 years",
+"5 years",
+"8 years",
+"20 years"
+],
+"a": [
+0
+],
+"e": "Charles I foi executado em 1649 e a Inglaterra virou república (chamada Commonwealth), com Oliver Cromwell como Lord Protector. Cromwell morreu em 1658, e em 1660 a monarquia voltou com Charles II. Conta: 1660 − 1649 = 11 anos. Macete: em 42 a briga começa, em 49 a cabeça cai, em 60 o rei volta; o 11 parece duas colunas sem coroa em cima.",
+"id": 439
+},
+{
+"c": 4,
+"q": "What was England called when it became a republic after 1649?",
+"o": [
+"The Commonwealth",
+"The Union",
+"The Protectorate of Wales",
+"The Glorious Revolution"
+],
+"a": [
+0
+],
+"e": "Charles I foi executado em 1649 e a Inglaterra virou república (chamada Commonwealth), com Oliver Cromwell como Lord Protector. Cromwell morreu em 1658, e em 1660 a monarquia voltou com Charles II. Conta: 1660 − 1649 = 11 anos. Macete: em 42 a briga começa, em 49 a cabeça cai, em 60 o rei volta; o 11 parece duas colunas sem coroa em cima.",
+"id": 440
+},
+{
+"c": 4,
+"q": "Why did Henry VIII marry Anne of Cleves?",
+"o": [
+"For political reasons",
+"For her beauty",
+"She was the love of his life",
+"He wanted a younger wife to have a son"
+],
+"a": [
+0
+],
+"e": "Anne of Cleves era uma princesa alemã. Henry casou com ela por razões POLÍTICAS (aliança) e se divorciou logo depois. Pegadinha: querer um filho homem foi o motivo para largar Catherine of Aragon e casar com Anne Boleyn. Macete: CLEVES → “CLaramente política”; casamento com princesa estrangeira = aliança.",
+"id": 441
+},
+{
+"c": 4,
+"q": "What was the name of Sir Francis Drake's ship, one of the first to sail around the world?",
+"o": [
+"The Golden Hind",
+"Mayflower",
+"The Queen Mary",
+"Turbinia"
+],
+"a": [
+0
+],
+"e": "Sir Francis Drake foi um dos comandantes na derrota da Armada Espanhola (1588, reinado de Elizabeth I) e um dos fundadores da tradição naval inglesa. O navio dele, o GOLDEN HIND, foi um dos primeiros a dar a volta ao mundo. Macete: Drake voltava cheio de OURO espanhol → GOLDEN Hind. Não confunda com Chichester (1966–67), o primeiro a dar a volta ao mundo SOZINHO.",
+"id": 442
+},
+{
+"c": 4,
+"q": "The 'Swinging Sixties' were a time of social change. What grew during this period?",
+"o": [
+"British fashion, cinema and popular music",
+"The number of university graduates",
+"Science and technology",
+"The number of middle-class families"
+],
+"a": [
+0
+],
+"e": "Os anos 1960, os 'Swinging Sixties', foram de grande mudança social: cresceram a moda, o cinema e a música pop britânicos (The Beatles e The Rolling Stones); as pessoas ficaram mais ricas e compraram carros e bens de consumo; leis sociais ficaram mais liberais (divórcio e aborto, na Inglaterra, em Gales e na Escócia); e a posição da mulher no trabalho melhorou. Macete: SWINGING = balançar → dançar ao som dos Beatles, de minissaia, indo ao cinema.",
+"id": 443
+},
+{
+"c": 4,
+"q": "Which TWO pop groups were famous in the 1960s?",
+"o": [
+"The Beatles",
+"The Rolling Stones",
+"Queen",
+"Oasis"
+],
+"a": [
+0,
+1
+],
+"e": "Os anos 1960, os 'Swinging Sixties', foram de grande mudança social: cresceram a moda, o cinema e a música pop britânicos (The Beatles e The Rolling Stones); as pessoas ficaram mais ricas e compraram carros e bens de consumo; leis sociais ficaram mais liberais (divórcio e aborto, na Inglaterra, em Gales e na Escócia); e a posição da mulher no trabalho melhorou. Macete: SWINGING = balançar → dançar ao som dos Beatles, de minissaia, indo ao cinema.",
+"id": 444
+},
+{
+"c": 5,
+"q": "How many Formula 1 Grand Prix events are held in the UK each year?",
+"o": [
+"One",
+"Two",
+"Three",
+"Four"
+],
+"a": [
+0
+],
+"e": "Pelo livro: o Reino Unido recebe UM Grande Prêmio de Fórmula 1 por ano. Pilotos britânicos campeões mundiais recentes: Damon Hill, Lewis Hamilton e Jenson Button (e, antes, o escocês Sir Jackie Stewart, 3 títulos). Macete: F1 = Fórmula UM = UM GP por ano.",
+"id": 445
+},
+{
+"c": 5,
+"q": "Which TWO of these are recent British Formula 1 world champions?",
+"o": [
+"Lewis Hamilton",
+"Jenson Button",
+"Andy Murray",
+"Chris Hoy"
+],
+"a": [
+0,
+1
+],
+"e": "Pelo livro: o Reino Unido recebe UM Grande Prêmio de Fórmula 1 por ano. Pilotos britânicos campeões mundiais recentes: Damon Hill, Lewis Hamilton e Jenson Button (e, antes, o escocês Sir Jackie Stewart, 3 títulos). Macete: F1 = Fórmula UM = UM GP por ano.",
+"id": 446
+},
+{
+"c": 6,
+"q": "How is the Speaker of the House of Commons chosen?",
+"o": [
+"By other MPs in a secret ballot",
+"Appointed by the King",
+"Appointed by the Prime Minister and Cabinet",
+"Elected in the general election"
+],
+"a": [
+0
+],
+"e": "O Speaker preside os debates da House of Commons. É um MP, mas é NEUTRO (não representa partido), embora continue representando a sua região como qualquer MP. É escolhido pelos outros MPs em votação SECRETA. Mantém a ordem nos debates e garante que as regras sejam seguidas. Macete: o Speaker é o “juiz de futebol” da Commons: escolhido pelos jogadores, em segredo, e sem torcer por time nenhum.",
+"id": 447
+},
+{
+"c": 4,
+"q": "Which prehistoric village in Orkney is the best-preserved in northern Europe and helps archaeologists understand life at the end of the Stone Age?",
+"o": [
+"Skara Brae",
+"Stonehenge",
+"Hadrian's Wall",
+"Chysauster"
+],
+"a": [
+0
+],
+"e": "Idade da Pedra: Stonehenge é um MONUMENTO (em Wiltshire, na Inglaterra); Skara Brae é uma ALDEIA, em Orkney, ilhas ao norte da Escócia, a aldeia pré-histórica mais bem preservada do norte da Europa, que ajuda arqueólogos a entender como se vivia no fim da Idade da Pedra. Macete: SKARA ≈ “CASA” → aldeia com casas de pedra; STONEhenge = só as pedras de pé. Hadrian's Wall é dos romanos, muito depois.",
+"id": 448
+},
+{
+"c": 4,
+"q": "In 1776, how many American colonies declared their independence?",
+"o": [
+"13",
+"10",
+"12",
+"50"
+],
+"a": [
+0
+],
+"e": "Em 1776, 13 colônias americanas declararam independência, dizendo que o povo tinha o direito de escolher o próprio governo. Os colonos venceram o exército britânico, e a Grã-Bretanha reconheceu a independência em 1783. Macete: 13 colônias = as 13 listras da bandeira dos EUA.",
+"id": 449
+},
+{
+"c": 4,
+"q": "In which year did Britain recognise the independence of the American colonies?",
+"o": [
+"1783",
+"1776",
+"1801",
+"1707"
+],
+"a": [
+0
+],
+"e": "Em 1776, 13 colônias americanas declararam independência, dizendo que o povo tinha o direito de escolher o próprio governo. Os colonos venceram o exército britânico, e a Grã-Bretanha reconheceu a independência em 1783. Macete: 13 colônias = as 13 listras da bandeira dos EUA.",
+"id": 450
+},
+{
+"c": 5,
+"q": "Which landscape architect designed the grounds around country houses so that they looked natural, with grass, trees and lakes?",
+"o": [
+"Lancelot 'Capability' Brown",
+"James Adam",
+"Thomas Cooley",
+"Charles Dyer"
+],
+"a": [
+0
+],
+"e": "Lancelot 'Capability' Brown (século XVIII) desenhou os terrenos das casas de campo para parecerem NATURAIS, com grama, árvores e lagos. Ele costumava dizer que um lugar tinha 'capability' (potencial). Gertrude Jekyll veio depois e ficou famosa pelos canteiros coloridos. Macete: BROWN = marrom, cor de terra, paisagem natural. Pegadinha: Adam (Robert Adam) é arquiteto de casas, não de jardins.",
+"id": 451
+},
+{
+"c": 6,
+"q": "How can you visit Parliament to watch a debate? (Choose TWO)",
+"o": [
+"Write to your local MP in advance to ask for tickets",
+"Queue on the day at the public entrance",
+"Phone an MSP",
+"Ask the Prime Minister's office"
+],
+"a": [
+0,
+1
+],
+"e": "Para assistir aos debates nas galerias públicas da Commons e da Lords: escrever com antecedência ao seu MP pedindo ingressos, OU entrar na fila na entrada pública no dia. A entrada é gratuita (às vezes a fila é longa). Macete: ESCREVA ou ESPERE (carta ao MP ou fila). Pegadinha: MSP é do Parlamento Escocês, não de Westminster.",
+"id": 452
+},
+{
+"c": 6,
+"q": "Is the following statement TRUE or FALSE? 'You must pay to watch debates from the public galleries in Parliament.'",
+"o": [
+"True",
+"False"
+],
+"a": [
+1
+],
+"e": "Para assistir aos debates nas galerias públicas da Commons e da Lords: escrever com antecedência ao seu MP pedindo ingressos, OU entrar na fila na entrada pública no dia. A entrada é gratuita (às vezes a fila é longa). Macete: ESCREVA ou ESPERE (carta ao MP ou fila). Pegadinha: MSP é do Parlamento Escocês, não de Westminster.",
+"id": 453
+},
+{
+"c": 5,
+"q": "Which charity works to prevent cruelty to children?",
+"o": [
+"NSPCC",
+"National Trust",
+"Sightsavers",
+"WWF"
+],
+"a": [
+0
+],
+"e": "Instituições de caridade do livro: crianças → NSPCC (National Society for the Prevention of Cruelty to Children); idosos → Age UK; sem-teto → Crisis e Shelter; animais doentes → PDSA; câncer → Cancer Research UK; meio ambiente → Friends of the Earth. O National Trust (1895) preserva prédios históricos, litoral e campo. Macete: NSPCC termina em C de CHILDREN (crianças).",
+"id": 454
+},
+{
+"c": 5,
+"q": "Which TWO charities help homeless people?",
+"o": [
+"Crisis",
+"Shelter",
+"Age UK",
+"PDSA"
+],
+"a": [
+0,
+1
+],
+"e": "Instituições de caridade do livro: crianças → NSPCC (National Society for the Prevention of Cruelty to Children); idosos → Age UK; sem-teto → Crisis e Shelter; animais doentes → PDSA; câncer → Cancer Research UK; meio ambiente → Friends of the Earth. O National Trust (1895) preserva prédios históricos, litoral e campo. Macete: NSPCC termina em C de CHILDREN (crianças).",
+"id": 455
+},
+{
+"c": 5,
+"q": "Which charity helps older people?",
+"o": [
+"Age UK",
+"NSPCC",
+"Friends of the Earth",
+"Shelter"
+],
+"a": [
+0
+],
+"e": "Instituições de caridade do livro: crianças → NSPCC (National Society for the Prevention of Cruelty to Children); idosos → Age UK; sem-teto → Crisis e Shelter; animais doentes → PDSA; câncer → Cancer Research UK; meio ambiente → Friends of the Earth. O National Trust (1895) preserva prédios históricos, litoral e campo. Macete: NSPCC termina em C de CHILDREN (crianças).",
+"id": 456
+},
+{
+"c": 5,
+"q": "When did motor-car racing begin in the UK?",
+"o": [
+"1902",
+"1894",
+"1918",
+"1939"
+],
+"a": [
+0
+],
+"e": "Pelo livro, a primeira corrida de carros no Reino Unido foi em 1902. Hoje há UM Grande Prêmio de Fórmula 1 por ano no país, e britânicos como Damon Hill, Lewis Hamilton e Jenson Button foram campeões mundiais. Macete: o motor deu a partida no ano 2 do século (19-02).",
+"id": 457
+},
+{
+"c": 6,
+"q": "How long does it take to give blood?",
+"o": [
+"About an hour",
+"About 20 minutes",
+"About 4 hours",
+"About a day"
+],
+"a": [
+0
+],
+"e": "Pelo livro, doar sangue leva cerca de UMA HORA, e você pode se cadastrar para doar sangue ou entrar no registro de doação de órgãos. Macete: 1 bolsa de sangue = 1 hora.",
+"id": 458
+},
+{
+"c": 6,
+"q": "Where do local authorities get the money to pay for their services? (Choose TWO)",
+"o": [
+"Central government",
+"Local taxes (council tax)",
+"Renting out council buildings",
+"Profits from stocks and bonds"
+],
+"a": [
+0,
+1
+],
+"e": "As autoridades locais (councils) oferecem serviços como educação, moradia, serviços sociais, bibliotecas e coleta de lixo. O dinheiro vem de DUAS fontes: do governo central e dos impostos locais (o council tax). Macete: o dinheiro vem DE CIMA (governo central) e DE CASA (council tax, pago por cada casa).",
+"id": 459
+},
+{
+"c": 5,
+"q": "How long does the Jewish festival of Hannukah last?",
+"o": [
+"8 days",
+"10 days",
+"14 days",
+"30 days"
+],
+"a": [
+0
+],
+"e": "Festas religiosas do livro: Diwali (hindus e sikhs, out./nov., 5 dias, festival das luzes; famoso em Leicester) · Hannukah (judeus, nov./dez., 8 DIAS; acende-se uma vela por dia no menorá) · Eid al-Fitr (muçulmanos, fim do Ramadã, o mês de jejum) · Eid ul Adha (lembra Ibrahim) · Vaisakhi (sikhs, 14 de abril). Macete: Hannukah = 8 dias = 8 velas do menorá. Pegadinha: 30 dias é o Ramadã.",
+"id": 460
+}
+]

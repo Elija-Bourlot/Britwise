@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Britwise – Life in the UK</title>
+<meta name="description" content="Britwise: Life in the UK study notes in Portuguese, Spanish and English, with memory tricks and a practice quiz.">
+<meta name="theme-color" content="#1d3a6b">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+  .hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#24478a 0%,#13295a 60%,#0d1d40 100%);color:#fff;padding:22px 16px 92px}
+  .hero::after{content:"";position:absolute;inset:0;opacity:.07;pointer-events:none;background:
+    linear-gradient(90deg,transparent 46%,#fff 46%,#fff 54%,transparent 54%),
+    linear-gradient(0deg,transparent 44%,#fff 44%,#fff 56%,transparent 56%),
+    linear-gradient(33deg,transparent 48%,#fff 48%,#fff 52%,transparent 52%),
+    linear-gradient(-33deg,transparent 48%,#fff 48%,#fff 52%,transparent 52%)}
+  .hero-in{position:relative;z-index:1;max-width:560px;margin:0 auto}
+  .brand{display:flex;align-items:center;justify-content:space-between}
+  .brand b{display:flex;align-items:center;gap:10px;font-size:18px;letter-spacing:.3px}
+  .brand img{width:36px;height:36px;border-radius:9px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+  .hero h1{font-size:clamp(34px,9vw,48px);line-height:1.05;margin:34px 0 10px;letter-spacing:-.5px}
+  .hero p{margin:0;opacity:.85;font-size:16px;max-width:30em}
+  .menu{position:relative;z-index:2;max-width:560px;width:100%;margin:-64px auto 0;padding:0 16px;display:grid;gap:12px}
+  .item{display:flex;align-items:center;gap:16px;width:100%;text-align:left;text-decoration:none;color:var(--text);
+    background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:0 2px 6px rgba(15,30,60,.06),0 10px 30px rgba(15,30,60,.08);
+    transition:transform .15s,box-shadow .15s}
+  .item:hover{transform:translateY(-2px);box-shadow:0 4px 10px rgba(15,30,60,.08),0 16px 36px rgba(15,30,60,.12)}
+  .item:active{transform:scale(.99)}
+  .tile{flex:none;width:56px;height:56px;border-radius:16px;display:grid;place-items:center}
+  .tile svg{width:28px;height:28px}
+  .t-blue{background:#e5ecfa;color:#1d3a6b}.t-red{background:#fde6e9;color:#c8102e}.t-green{background:#e1f3ea;color:#1f7a4d}
+  :root[data-theme="dark"] .t-blue{background:#22304b;color:#9dbbff}:root[data-theme="dark"] .t-red{background:#3d1f26;color:#ff8092}:root[data-theme="dark"] .t-green{background:#18342a;color:#6fd8a4}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .t-blue{background:#22304b;color:#9dbbff}:root:not([data-theme="light"]) .t-red{background:#3d1f26;color:#ff8092}:root:not([data-theme="light"]) .t-green{background:#18342a;color:#6fd8a4}}
+  .item b{display:block;font-size:18px;margin-bottom:2px}
+  .item span{display:block;font-size:14px;color:var(--muted);line-height:1.4}
+  .item .chev{margin-left:auto;color:var(--muted);font-size:22px;flex:none}
+  .pill{display:inline-block!important;margin-top:6px;font-size:12px!important;font-weight:700;color:var(--brand)!important;background:var(--surface2);padding:2px 9px;border-radius:99px}
+  footer{margin-top:auto;text-align:center;font-size:12.5px;color:var(--muted);padding:28px 16px 22px;max-width:560px;align-self:center}
+  footer b{display:block;color:var(--text);font-weight:600;margin-bottom:4px}
+  .themeb{border:0;background:rgba(255,255,255,.14);color:#fff;width:38px;height:38px;border-radius:99px;display:grid;place-items:center}
+  /* language sheet */
+  .scrim{position:fixed;inset:0;background:rgba(5,12,28,.5);display:none;z-index:50;align-items:flex-end;justify-content:center}
+  .scrim.open{display:flex}
+  .sheet{background:var(--surface);color:var(--text);width:100%;max-width:560px;border-radius:22px 22px 0 0;padding:10px 16px 24px;animation:up .2s ease-out}
+  @media (min-width:640px){.scrim{align-items:center}.sheet{border-radius:22px}}
+  @keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+  .grab{width:40px;height:5px;border-radius:9px;background:var(--line);margin:4px auto 12px}
+  .sheet h2{font-size:18px;margin:0 4px 12px}
+  .lang{display:flex;align-items:center;gap:14px;width:100%;border:2px solid var(--line);background:var(--surface);border-radius:14px;padding:14px;margin-bottom:10px;font-size:16px;font-weight:600;text-align:left}
+  .lang .code{width:40px;height:40px;border-radius:12px;background:var(--surface2);display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--brand)}
+  .lang[aria-checked="true"]{border-color:var(--brand)}
+  .lang[aria-checked="true"]::after{content:"✓";margin-left:auto;color:var(--brand);font-weight:800}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="brand">
+      <b><img src="assets/icon.svg" alt="">Britwise</b>
+      <button class="themeb" id="themeBtn" type="button" aria-label="Theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    </div>
+    <h1>Life in the UK</h1>
+    <p id="tagline"></p>
+  </div>
+</header>
+
+<nav class="menu" aria-label="Menu">
+  <a class="item" id="goMat" href="material.html">
+    <i class="tile t-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg></i>
+    <div><b id="mT"></b><span id="mD"></span><span class="pill" id="mP"></span></div><i class="chev">›</i>
+  </a>
+  <a class="item" id="goQuiz" href="quiz.html">
+    <i class="tile t-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></i>
+    <div><b id="qT"></b><span id="qD"></span><span class="pill" id="qP"></span></div><i class="chev">›</i>
+  </a>
+  <button class="item" id="goLang" type="button" aria-haspopup="dialog">
+    <i class="tile t-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 4 10 15 15 0 0 1-4 10 15 15 0 0 1-4-10 15 15 0 0 1 4-10z"/></svg></i>
+    <div><b id="lT"></b><span id="lD"></span></div><i class="chev">›</i>
+  </button>
+</nav>
+
+<footer><span id="disc"></span></footer>
+
+<div class="scrim" id="scrim" role="dialog" aria-modal="true" aria-labelledby="sheetT">
+  <div class="sheet">
+    <div class="grab"></div>
+    <h2 id="sheetT"></h2>
+    <div id="langs"></div>
+  </div>
+</div>
+
+<script src="assets/i18n.js"></script>
+<script>
+(function(){
+  var I=I18N,lang=I.getLang(),$=function(i){return document.getElementById(i)};
+  function render(){
+    var T=I.S[lang];document.documentElement.lang=I.htmlLang[lang];
+    $('tagline').textContent=T.tagline;
+    $('mT').textContent=T.menuMaterial;$('mD').textContent=T.menuMaterialD;
+    var read=I.store('read')||{},n=Object.keys(read).length;
+    $('mP').textContent=n+' / 5 '+T.read5;
+    $('qT').textContent=T.menuQuiz;$('qD').textContent=T.menuQuizD;
+    var h=I.store('hist')||[],last=h[h.length-1],nm=Object.keys(I.store('mistakes')||{}).length;
+    $('qP').textContent=last?(T.history+': '+last.s+'/'+last.n):T.examFacts;
+    $('qP').style.display='';
+    $('lT').textContent=T.menuLang;$('lD').textContent=I.langNames[lang];
+    $('disc').textContent=T.disclaimer;
+    $('sheetT').textContent=T.chooseLang;$('themeBtn').setAttribute('aria-label',T.theme);
+    $('goMat').href='material.html?lang='+lang;$('goQuiz').href='quiz.html?lang='+lang;
+    $('langs').innerHTML=['pt','es','en'].map(function(l){
+      return '<button class="lang" role="radio" aria-checked="'+(l===lang)+'" data-l="'+l+'"><span class="code">'+l.toUpperCase()+'</span>'+I.langNames[l]+'</button>'}).join('');
+  }
+  $('goLang').onclick=function(){$('scrim').classList.add('open');var b=$('langs').querySelector('[aria-checked=true]');if(b)b.focus()};
+  $('scrim').onclick=function(e){
+    var b=e.target.closest('.lang');
+    if(b){lang=b.dataset.l;I.store('lang',lang);history.replaceState(null,'','?lang='+lang);render()}
+    if(b||e.target===this)this.classList.remove('open');
+  };
+  addEventListener('keydown',function(e){if(e.key==='Escape')$('scrim').classList.remove('open')});
+  $('themeBtn').onclick=I.toggleTheme;
+  render();
+})();
+</script>
+</body>
+</html>

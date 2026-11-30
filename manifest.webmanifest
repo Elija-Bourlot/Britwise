@@ -1,0 +1,14 @@
+{
+  "name": "Britwise – Life in the UK",
+  "short_name": "Britwise",
+  "description": "Life in the UK study notes and practice quiz in Portuguese, Spanish and English.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#13295a",
+  "theme_color": "#1d3a6b",
+  "icons": [
+    {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}

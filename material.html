@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Britwise – Study notes</title>
+<meta name="description" content="Life in the UK study notes with memory tricks, in Portuguese, Spanish and English.">
+<meta name="theme-color" content="#1d3a6b">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#doc">Skip to content</a>
+<header class="top">
+  <div class="top-in">
+    <a class="backbtn" id="menuBtn" href="index.html"><span aria-hidden="true">‹</span> <span id="menuTxt">Menu</span></a>
+    <div class="ptitle"><img src="assets/icon.svg" alt=""><span id="pageTitle">Material</span></div>
+    <button class="iconbtn" id="themeBtn" type="button" aria-label="Theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  </div>
+</header>
+
+<div class="wrap" id="wrap">
+  <nav class="side" id="side" aria-label="Chapters">
+   <details id="sideDet" open>
+    <summary id="chSum">☰ <span>Chapters</span></summary>
+    <h3 id="chHead">Chapters</h3>
+    <div id="chapters"></div>
+    <h3 id="progHead" style="margin-top:14px">Progress</h3>
+    <div class="progress"><i id="progBar"></i></div>
+    <p class="small" id="progTxt"></p>
+   </details>
+  </nav>
+
+  <main>
+    <div class="search">
+      <input id="q" type="search" autocomplete="off">
+    </div>
+    <div class="tools" id="tools">
+      <button class="chip" id="allBtn" type="button"></button>
+      <button class="chip" id="readBtn" type="button"></button>
+      <button class="chip" id="fontBtn" type="button">A±</button>
+      <button class="chip" id="printBtn" type="button"></button>
+    </div>
+    <div id="overview"></div>
+    <article class="doc" id="doc" tabindex="-1"></article>
+    <div class="endnav" id="endnav"></div>
+  </main>
+</div>
+<button class="cta totop" id="totop" type="button" aria-label="Top">↑</button>
+
+<script src="assets/i18n.js"></script>
+<script src="assets/md.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
