@@ -2,7 +2,7 @@
 (function(){
   var S={
     pt:{
-      appName:'Britwise',tagline:'Material de estudo e simulados para o Life in the UK Test',menuMaterial:'Material de estudo',menuMaterialD:'Os capítulos do livro oficial, com macetes',menuQuiz:'Quiz',menuQuizD:'461 perguntas · treino, simulado e revisão',menuLang:'Idioma',chooseLang:'Escolha o idioma',back:'Menu',close:'Fechar',openFull:'Abrir no material',inMaterial:'No material',noExcerpt:'Não achei um trecho exato. Abrindo o capítulo.',read5:'lidos',chooseChapter:'Escolha uma parte para estudar',disclaimer:'Baseado no livro oficial do Home Office (3ª edição). Material não oficial.',examFacts:'24 perguntas · 45 min · 75% para passar',
+      appName:'Britwise',tagline:'Material de estudo e simulados para o Life in the UK Test',menuMaterial:'Material de estudo',menuMaterialD:'Os capítulos do livro oficial, com macetes',menuQuiz:'Quiz',menuQuizD:'601 perguntas · treino, simulado e revisão',menuLang:'Idioma',chooseLang:'Escolha o idioma',back:'Menu',close:'Fechar',openFull:'Abrir no material',inMaterial:'No material',noExcerpt:'Não achei um trecho exato. Abrindo o capítulo.',read5:'lidos',chooseChapter:'Escolha uma parte para estudar',disclaimer:'Baseado no livro oficial do Home Office (3ª edição). Material não oficial.',examFacts:'24 perguntas · 45 min · 75% para passar',
       siteTitle:'Life in the UK – Estudo',material:'Material',quiz:'Quiz',openQuiz:'Abrir o quiz',
       chapters:'Capítulos',search:'Buscar no material (ex.: Magna Carta, 1066, Elgar)',
       noResults:'Nada encontrado para',results:'resultados',read:'Lido',markRead:'Marcar como lido',markUnread:'Desmarcar lido',
@@ -30,7 +30,7 @@
       learnMore:'Ver no material'
     },
     es:{
-      appName:'Britwise',tagline:'Material de estudio y simulacros para el Life in the UK Test',menuMaterial:'Material de estudio',menuMaterialD:'Los capítulos del libro oficial, con trucos',menuQuiz:'Quiz',menuQuizD:'461 preguntas · práctica, simulacro y repaso',menuLang:'Idioma',chooseLang:'Elige el idioma',back:'Menú',close:'Cerrar',openFull:'Abrir en el material',inMaterial:'En el material',noExcerpt:'No encontré un fragmento exacto. Abriendo el capítulo.',read5:'leídos',chooseChapter:'Elige una parte para estudiar',disclaimer:'Basado en el libro oficial del Home Office (3.ª edición). Material no oficial.',examFacts:'24 preguntas · 45 min · 75 % para aprobar',
+      appName:'Britwise',tagline:'Material de estudio y simulacros para el Life in the UK Test',menuMaterial:'Material de estudio',menuMaterialD:'Los capítulos del libro oficial, con trucos',menuQuiz:'Quiz',menuQuizD:'601 preguntas · práctica, simulacro y repaso',menuLang:'Idioma',chooseLang:'Elige el idioma',back:'Menú',close:'Cerrar',openFull:'Abrir en el material',inMaterial:'En el material',noExcerpt:'No encontré un fragmento exacto. Abriendo el capítulo.',read5:'leídos',chooseChapter:'Elige una parte para estudiar',disclaimer:'Basado en el libro oficial del Home Office (3.ª edición). Material no oficial.',examFacts:'24 preguntas · 45 min · 75 % para aprobar',
       siteTitle:'Life in the UK – Estudio',material:'Material',quiz:'Quiz',openQuiz:'Abrir el quiz',
       chapters:'Capítulos',search:'Buscar en el material (ej.: Magna Carta, 1066, Elgar)',
       noResults:'No se encontró nada para',results:'resultados',read:'Leído',markRead:'Marcar como leído',markUnread:'Desmarcar leído',
@@ -57,7 +57,7 @@
       learnMore:'Ver en el material'
     },
     en:{
-      appName:'Britwise',tagline:'Study notes and mock tests for the Life in the UK Test',menuMaterial:'Study notes',menuMaterialD:'The official handbook chapters, with memory tricks',menuQuiz:'Quiz',menuQuizD:'461 questions · practice, mock tests and review',menuLang:'Language',chooseLang:'Choose your language',back:'Menu',close:'Close',openFull:'Open in the notes',inMaterial:'In the notes',noExcerpt:"Couldn't find an exact passage. Opening the chapter.",read5:'read',chooseChapter:'Choose a part to study',disclaimer:'Based on the official Home Office handbook (3rd edition). Unofficial study material.',examFacts:'24 questions · 45 min · 75% to pass',
+      appName:'Britwise',tagline:'Study notes and mock tests for the Life in the UK Test',menuMaterial:'Study notes',menuMaterialD:'The official handbook chapters, with memory tricks',menuQuiz:'Quiz',menuQuizD:'601 questions · practice, mock tests and review',menuLang:'Language',chooseLang:'Choose your language',back:'Menu',close:'Close',openFull:'Open in the notes',inMaterial:'In the notes',noExcerpt:"Couldn't find an exact passage. Opening the chapter.",read5:'read',chooseChapter:'Choose a part to study',disclaimer:'Based on the official Home Office handbook (3rd edition). Unofficial study material.',examFacts:'24 questions · 45 min · 75% to pass',
       siteTitle:'Life in the UK – Study',material:'Study notes',quiz:'Quiz',openQuiz:'Open the quiz',
       chapters:'Chapters',search:'Search the notes (e.g. Magna Carta, 1066, Elgar)',
       noResults:'Nothing found for',results:'results',read:'Read',markRead:'Mark as read',markUnread:'Mark as unread',
